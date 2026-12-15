@@ -347,7 +347,7 @@ def page_home():
     <div class="contact-grid reveal">
       <div class="card"><h3>{ICONS['mail']}Email</h3><ul class="email-list">{emails}</ul></div>
       <div class="card"><h3>{ICONS['pin']}Office</h3><address>{addr}</address></div>
-      <div class="card globe-card"><h3>{ICONS['globe']}Visitors</h3><div class="globe"><script type="text/javascript" id="clstr_globe" src="{SITE['globe']}"></script><p class="globe-fallback">The visitor map loads on the published site.</p></div></div>
+      <div class="card globe-card"><h3>{ICONS['globe']}Visitors</h3><div class="globe"><script type="text/javascript" id="mmvst_globe" src="{SITE['globe']}" onerror="var c=this.closest('.globe-card');if(c)c.classList.add('globe-off')"></script><p class="globe-fallback">The visitor map loads on the published site.</p></div></div>
     </div>
   </div>
 </section>

@@ -390,7 +390,7 @@ strong { font-weight: 600; color: var(--text); }
 address { font-style: normal; color: var(--text-2); line-height: 1.7; }
 .globe-card { display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .globe-card { align-items: stretch; justify-content: flex-start; }
-.globe-card .globe { flex: 1; min-height: 150px; display: block; text-align: center; }
+.globe-card .globe { flex: 1; min-height: 150px; display: block; text-align: center; width: 100%; max-width: 260px; margin: 0 auto; }
 .globe-card .globe canvas, .globe-card .globe iframe, .globe-card .globe img { margin: 0 auto; }
 .globe-fallback { display: none; margin: 36px 0 0; font-size: 14px; color: var(--muted); }
 .globe.empty .globe-fallback { display: block; }

@@ -29,7 +29,7 @@ SITE = {
         "Exhibition Rd, South Kensington",
         "London SW7 2AZ, United Kingdom",
     ],
-    "globe": "https://clustrmaps.com/globe.js?d=6ynszbKujIV1IrI5z0mH_1B2PjhdppWaW_9Noyn3tPY",
+    "globe": "https://mapmyvisitors.com/globe.js?d=lqU428CnDfA9HHk2CpblO9f9Qt5BMCmEsNOq_dybG5o",  # MapMyVisitors (ClustrMaps is defunct)
 }
 
 BIO = [

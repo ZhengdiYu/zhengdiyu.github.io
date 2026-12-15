@@ -164,7 +164,7 @@
     vids.forEach(function (v) { if (v.dataset.src) v.src = v.dataset.src; v.play(); });
   }
 
-  /* ---- visitor globe (ClustrMaps) ----
+  /* ---- visitor globe (MapMyVisitors) ----
      Local file:// previews can't load the widget, so they get a short note.
      On the live site, give the widget time; if it never renders (e.g. blocked
      by a content blocker), hide the card instead of leaving an empty box. */
@@ -175,7 +175,7 @@
       var inside = Array.prototype.some.call(globe.querySelectorAll("*"), function (el) {
         return !/^(SCRIPT|P)$/.test(el.tagName);
       });
-      return inside || !!document.querySelector('iframe[src*="clustrmaps"], img[src*="clustrmaps"], a[href*="clustrmaps"], canvas');
+      return inside || !!document.querySelector('.mmvst_outer, iframe[src*="mapmyvisitors"], img[src*="mapmyvisitors"]');
     };
     setTimeout(function () {
       if (globeRendered()) return;
