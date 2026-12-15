@@ -366,7 +366,7 @@ def page_publications():
     t = THESIS
     thesis = pub_row(dict(id=t["id"], title=t["title"], authors=["<b>Zhengdi Yu</b>"], venue=t["venue"],
                           tldr="Explicit and implicit 3D representations for scene understanding and parametric hand reconstruction.",
-                          media=("image", "images/durham.png", None), links=t["links"]), pre)
+                          media=("image", "assets/media/logos/durham.png", None), links=t["links"]), pre)
     thesis = thesis.replace('class="pub-media"', 'class="pub-media" style="background:#fff;padding:28px"', 1) \
                    .replace('<img src=', '<img style="object-fit:contain" src=', 1)
     n_first = sum(1 for p in PUBS if p.get("first"))
@@ -461,6 +461,7 @@ def page_projects():
 def write(rel, text):
     path = os.path.join(ROOT, rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
+    text = re.sub(r'<img (?![^>]*decoding=)', '<img decoding="async" ', text)  # decode off the main thread
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
     print(f"wrote {rel} ({len(text) // 1024} KB)")

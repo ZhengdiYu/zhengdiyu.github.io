@@ -50,24 +50,24 @@ INTERESTS = ["4D Human & Hand Motion", "Geometric Motion Priors", "Hand & Human�
              "Parametric Models", "Spatial Intelligence"]
 
 AFFILIATIONS = [
-    ("Imperial College London", "https://www.imperial.ac.uk/", "images/imperial.png", "PhD · 2023–"),
+    ("Imperial College London", "https://www.imperial.ac.uk/", "assets/media/logos/imperial.png", "PhD · 2023–"),
     ("Epic Games", "https://www.epicgames.com/", "https://upload.wikimedia.org/wikipedia/commons/3/31/Epic_Games_logo.svg", "Research Intern · 2025–"),
-    ("Tencent AI Lab", "https://ailab.tencent.com/ailab/en/index/", "images/tencent.png", "Research Intern · 2022–23"),
-    ("Durham University", "https://www.dur.ac.uk/", "images/durham.png", "MRes · 2023"),
+    ("Tencent AI Lab", "https://ailab.tencent.com/ailab/en/index/", "assets/media/logos/tencent.png", "Research Intern · 2022–23"),
+    ("Durham University", "https://www.dur.ac.uk/", "assets/media/logos/durham.png", "MRes · 2023"),
 ]
 
 # Experience section (home page), shown in this order.
 EXPERIENCE = [
-    dict(kind="academia", org="Imperial College London", url="https://www.imperial.ac.uk/", logo="images/imperial.png",
+    dict(kind="academia", org="Imperial College London", url="https://www.imperial.ac.uk/", logo="assets/media/logos/imperial.png",
          role="PhD in Computing", when="2023–present"),
     dict(kind="industry", org="Epic Games", url="https://www.epicgames.com/",
          logo="https://upload.wikimedia.org/wikipedia/commons/3/31/Epic_Games_logo.svg",
          role="Research Intern", when="2026–present"),
     dict(kind="industry", org="Meshcapade", url="https://meshcapade.com/", logo="assets/media/meshcapade_mark.png",
          role="Research Intern", when="2025–2026"),
-    dict(kind="industry", org="Tencent AI Lab", url="https://ailab.tencent.com/ailab/en/index/", logo="images/tencent.png",
+    dict(kind="industry", org="Tencent AI Lab", url="https://ailab.tencent.com/ailab/en/index/", logo="assets/media/logos/tencent.png",
          role="Research Intern", when="2022–2023"),
-    dict(kind="academia", org="Durham University", url="https://www.dur.ac.uk/", logo="images/durham.png",
+    dict(kind="academia", org="Durham University", url="https://www.dur.ac.uk/", logo="assets/media/logos/durham.png",
          role="MRes in Computer Science", when="2023"),
 ]
 
@@ -241,6 +241,6 @@ PROJECTS = [
 
 SHOWREEL = ["projects/videos/1.mp4", "projects/videos/2.mp4"]
 
-PLATFORMS = [("Blender", "https://www.blender.org/", "images/blender.png"),
-             ("Unity", "https://unity.com/", "images/unity.png"),
-             ("Unreal Engine", "https://www.unrealengine.com/", "images/ue.png")]
+PLATFORMS = [("Blender", "https://www.blender.org/", "assets/media/logos/blender.png"),
+             ("Unity", "https://unity.com/", "assets/media/logos/unity.png"),
+             ("Unreal Engine", "https://www.unrealengine.com/", "assets/media/logos/ue.png")]

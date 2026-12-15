@@ -164,7 +164,7 @@ body:has(.proj) .page-hero { --block: var(--b-stone); }
 .kicker, .exp-kind { font-size: 11px; color: var(--accent-ink); }
 
 /* ---------- nav ---------- */
-.nav { background: color-mix(in srgb, var(--bg) 86%, transparent); }
+.nav { background: var(--bg); }
 .nav.scrolled { border-bottom: 2px solid var(--edge); }
 .nav-links a { border-radius: 0; }
 .nav-links a:hover, .nav-links a.active { background: var(--bg-soft); box-shadow: inset 0 -3px 0 var(--grass); }
@@ -199,7 +199,7 @@ body:has(.proj) .page-hero { --block: var(--b-stone); }
 .btn, .pill, .copy-btn {
   border: 2px solid var(--edge); background: var(--surface); color: var(--text);
   box-shadow: var(--bevel), var(--drop-sm);
-  transition: transform .08s steps(2), box-shadow .08s steps(2);
+  transition: transform .12s ease-out, box-shadow .12s ease-out;
 }
 .btn:hover, .pill:hover { transform: translate(-1px, -1px); box-shadow: var(--bevel), 4px 4px 0 var(--edge); border-color: var(--edge); background: var(--surface); }
 .btn:active, .pill:active { transform: translate(3px, 3px); box-shadow: var(--bevel); }
@@ -231,7 +231,7 @@ body:has(.proj) .page-hero { --block: var(--b-stone); }
 .hero .bio a:hover { color: var(--magenta); }
 
 /* ---------- cards that lift like blocks ---------- */
-.exp, .pub, .pub-card { transition: transform .12s steps(3), box-shadow .12s steps(3); }
+.exp, .pub, .pub-card { transition: transform .18s ease-out, box-shadow .18s ease-out; }
 .exp:hover, .pub:hover, .pub-card:hover { border-color: var(--edge); transform: translate(-2px, -2px); box-shadow: var(--bevel), 6px 6px 0 var(--edge); }
 .exp-logo { border-radius: 0 !important; }
 .pub-media { border-radius: 0 !important; outline: 0; }
@@ -270,7 +270,7 @@ body:has(.proj) .page-hero { --block: var(--b-stone); }
 .footer .socials-sm a { border-radius: 0; }
 
 /* ---------- motion: reveal in steps, like blocks placing ---------- */
-.reveal { transition: opacity .45s steps(4), transform .45s steps(4); }
+.reveal { transition: opacity .5s ease-out, transform .5s cubic-bezier(.2,.7,.2,1); }
 
 .page-hero ~ .section .section-head h2 { font-size: 30px; }
 .proj h3 { font-weight: 400; font-size: 28px; letter-spacing: .01em; }
