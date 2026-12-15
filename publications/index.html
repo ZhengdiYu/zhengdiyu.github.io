@@ -1,757 +1,266 @@
 <!doctype html>
-<!--[if lt IE 7]> <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
-<!--[if IE 7]>    <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
-<!--[if IE 8]>    <html class="no-js lt-ie9" lang="en"> <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+<html lang="en" class="no-js">
 <head>
-	<meta charset="utf-8">
-	<meta name="google-site-verification" content="L2t4WUlr-d1jKWcdTLvESXmytW2TiXxjTxztz1dfgkk" />
-	<title>Research | Zhengdi Yu</title>
-
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<script src="/js/vendor/modernizr-2.5.3.min.js"></script>
-
-	<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
-	<script>window.jQuery || document.write('<script src="/js/vendor/jquery-1.7.2.min.js"><\/script>')</script>
-
-	<script src="/js/vendor/spamspan.min.js"></script>
-	<script src="/js/vendor/prettify.js"></script>
-
-	<link rel="stylesheet" href="/plugins/social-media-widget/social_widget.css?ver=3.9.1">
-	<link rel="stylesheet" href="/glyphicons/css/glyphicons.css">
-	<link rel="stylesheet" href="/css/bootstrap.css">
-	<link rel="stylesheet" href="/css/bootstrap-responsive.css">
-	<link rel="stylesheet" href="/css/app.css">
-	<script type='text/javascript' src='/js/plugins.js'></script>
-	<script type='text/javascript' src='/js/main.js'></script>
-	<link rel="canonical" href="/">
-	<link rel="shortcut icon" href="/images/logo.png">
-
-	<style type="text/css">
-		a.toggle_text_link {
-			cursor:pointer;
-		}
-
-		pre.invisible_text {
-			display: none;
-		}
-
-		/* Imperial Blue Banner Override - High specificity to override Bootstrap */
-		body .navbar-inner,
-		body .navbar .btn-navbar {
-			background-color: #002147 !important; /* Solid Imperial blue */
-			background-image: none !important; /* Remove all gradients */
-			background-repeat: repeat-x !important;
-		}
-
-		/* White text for navbar */
-		body .navbar .brand,
-		body .navbar .nav > li > a {
-			color: #ffffff !important; /* White text for contrast */
-			font-weight: bold;
-		}
-
-		/* Ensure proper brand positioning */
-		body .navbar .brand {
-			float: left !important;
-			margin-left: 0 !important;
-			padding: 10px 15px !important;
-			line-height: 20px !important;
-			text-decoration: none !important;
-		}
-
-		/* Active and hover states */
-		body .navbar .nav .current-page-ancestor > a,
-		body .navbar .nav .current-page-ancestor > a:hover,
-		body .navbar .nav .active > a,
-		body .navbar .nav .active > a:hover {
-			background-color: rgba(255, 255, 255, 0.2) !important; /* Light overlay for active state */
-			color: #ffffff !important; /* White text for contrast */
-			font-weight: bold;
-		}
-
-		body .nav-collapse .nav > li > a:hover,
-		body .nav-collapse .dropdown-menu a:hover {
-			background-color: rgba(255, 255, 255, 0.15) !important; /* Light overlay for hover state */
-			color: #ffffff !important; /* White text for contrast */
-			font-weight: bold;
-		}
-	</style>
-	<script language="javascript" type="text/javascript">
-		function toggle(element) {
-			if(element.style.display=="block") {
-				element.style.display="none";
-			} else {
-				element.style.display="block";
-			}
-		}
-	</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications | Zhengdi Yu</title>
+<meta name="description" content="Publications by Zhengdi Yu on 3D/4D human and hand motion, motion priors and 3D reconstruction (CVPR, NeurIPS, ECCV, ICCV).">
+<meta name="author" content="Zhengdi Yu">
+<meta name="google-site-verification" content="L2t4WUlr-d1jKWcdTLvESXmytW2TiXxjTxztz1dfgkk">
+<link rel="canonical" href="https://zhengdiyu.github.io/publications/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Publications | Zhengdi Yu">
+<meta property="og:description" content="Publications by Zhengdi Yu on 3D/4D human and hand motion, motion priors and 3D reconstruction (CVPR, NeurIPS, ECCV, ICCV).">
+<meta property="og:url" content="https://zhengdiyu.github.io/publications/">
+<meta property="og:image" content="https://zhengdiyu.github.io/assets/media/portrait.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@Zhengdi_Yu">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0e12" media="(prefers-color-scheme: dark)">
+<link id="favicon" rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Jersey+10&family=Silkscreen&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link id="voxel-css" rel="stylesheet" href="../assets/css/voxel.css">
+<script>(function(){var r=document.documentElement;var s=null;try{s=new URLSearchParams(location.search).get("style")||localStorage.getItem("style")}catch(e){}if(!/^(classic|voxel)(-thin)?$/.test(s||""))s="voxel-thin";r.setAttribute("data-style",s);document.getElementById("voxel-css").disabled=s.indexOf("voxel")!==0;if(s.indexOf("voxel")===0){var f=document.getElementById("favicon");f.href=f.href.replace("favicon.svg","favicon-voxel.svg")}try{localStorage.setItem("style",s)}catch(e){}})();</script>
+<script>(function(){try{var t=localStorage.getItem("theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 </head>
-
-<body class="page page-id-25 page-parent page-template-default top-navbar">
-  <!--[if lt IE 7]><div class="alert">Your browser is <em>ancient!</em> <a href="http://browsehappy.com/">Upgrade to a different browser</a> or <a href="http://www.google.com/chromeframe/?redirect=true">install Google Chrome Frame</a> to experience this site.</div><![endif]-->
-
-    <header id="banner" class="navbar navbar-fixed-top" role="banner">
-		<div class="navbar-inner">
-			<div class="container">
-				<a class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-				</a>
-				<a class="brand" href="/">
-					Zhengdi Yu
-				</a>
-				<nav id="nav-main" class="nav-collapse" role="navigation">
-					<ul class="nav">
-						<li class="menu-home"><a href="/">Home</a></li>
-						<li class="menu-publications active active"><a href="/publications/">Publications</a></li>
-						<li class="menu-projects"><a href="/projects/">Projects</a></li>
-					</ul>
-				</nav>
-			</div>
-		</div>
-	</header>
-
-    <div id="wrap" class="container" role="document">
-		<div id="content" class="row">
-			<!--======= Publications ========-->
-			<div id="main" class="span12" role="main">
-				<div class="page-header" id="publications">
-					<h1>Publications</h1>
-				</div>
-
-				<!-- google scholar & dblp -->
-				<div align="center">
-					<img src="/images/scholar.png" width="15" height="15" /> <a href="https://scholar.google.com/citations?user=yo6O6MMAAAAJ&hl=en&oi=ao">Google Scholar</a>
-					&nbsp;&nbsp;&middot;&nbsp;&nbsp;
-					<img src="/images/dblp.png" width="15" height="15" /> <a href="https://dblp.org/pid/286/8249.html">DBLP</a>
-					&nbsp;&nbsp;&middot;&nbsp;&nbsp;
-					<img src="/images/ResearchGate.png" width="15" height="15" /> <a href="https://www.researchgate.net/profile/Zhengdi-Yu">ResearchGate</a>
-					<!--
-					&nbsp;&nbsp;&nbsp;&nbsp;
-					<b><sup>#</sup></b>: corresponding author
-					-->
-				</div>
-
-                <!-- 2026 publications -->
-                <div class="row" style="margin-bottom: 1em;">
-                    <div class="span6 offset3">
-                        <h2>2026</h2>
-                    </div>
-                </div>
-
-                <!-- HaNDF -->
-                <div class="row" style="margin-bottom: 1em;">
-                    <div class="span2 offset1">
-                        <a href="https://circle-group.github.io/research/HaNDF/">
-                            <img class="dropshadow pull-right" alt="HaNDF: object-conditioned hand pose refinement and recovery" src="https://circle-group.github.io/research/HaNDF/static/images/teaser.jpg" width="190" style="height: auto;" />
-                        </a>
-                    </div>
-                    <div class="span8">
-                        <a href="https://circle-group.github.io/research/HaNDF/">
-                            <strong>HaNDF: Object-Conditioned Geometric Neural Hand Distance Fields</strong>
-                        </a>
-                        <br />
-                        Zuhao Liu, Melih Darcan, <b>Zhengdi Yu</b>, Riza Alp Guler,
-                        <a href="https://tolgabirdal.github.io/">Tolga Birdal</a>
-                        <br />
-                        <b>NeurIPS 2026</b>
-                        <br />
-                        <em>An object-conditioned geometric hand pose prior for denoising, completion, generation, and hand recovery.</em>
-                        <br />
-                        <ul class="inline middot">
-                            <li><em class="icon-home"></em> <a href="https://circle-group.github.io/research/HaNDF/">project page</a></li>
-                            <li><em class="icon-file"></em> <a href="https://arxiv.org/abs/2611.08578">paper</a></li>
-                            <li>
-                                <em class="icon-circle-info"></em>
-                                <a class="toggle_text_link" onclick="javascript:toggle(liu2026handf);">abstract</a>
-                                <pre id="liu2026handf" class="invisible_text">We propose, HaNDF, object-conditional neural distance fields as data-driven priors for modeling the plausible hand–object configurations, in the product manifold of hand articulations. While recent unconditional generative priors showed success in modeling human pose, hands are versatile articulated bodies often found in interaction with other objects. This makes it crucial to develop a generative prior which can model the plausible hand poses conditioned on the object under interaction. To this end, our HaNDF proposes a geometry-aware, object-conditioned neural distance field, representing the plausible articulations in the zero-level set of a conditional field. We leverage tools from Riemannian geometry to (i) represent plausible hands in the zero level-set of an object-induced neural field, and (ii) project a given pose onto this field. Using HaNDF, we can also optimize for a plausible condition, determining the object under interaction. Our extensive evaluations demonstrate that our HaNDF provides a flexible and powerful prior for hand–object interaction, suitable for applications such as pose refinement, reconstruction under occlusion, and physically plausible manipulation synthesis.</pre>
-                            </li>
-                            <li><em class="icon-github"></em> <a href="https://github.com/circle-group/HaNDF">source code</a></li>
-                            <li>
-                                <em class="icon-bookmark"></em>
-                                <a class="toggle_text_link" onclick="javascript:toggle(liu2026handf2);">bibtex</a>
-                                <pre id="liu2026handf2" class="invisible_text">
-@inproceedings{liu2026handf,
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html">Zhengdi Yu</a>
+    <nav aria-label="Main"><ul class="nav-links"><li><a href="../index.html#about">About</a></li><li><a href="../index.html#news">News</a></li><li><a href="../publications/index.html" class="active">Publications</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../projects/index.html">Projects</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+    <div class="nav-actions">
+      <button class="icon-btn style-toggle" type="button" aria-label="Switch to classic style" title="Switch to classic style"><span class="to-classic">Classic</span><span class="to-voxel">Voxel</span></button>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+<main>
+<section class="page-hero">
+  <div class="container">
+    <span class="kicker">Research</span>
+    <h1>Publications</h1>
+    <p>Geometric learning for 3D and 4D articulated motion (hands, bodies and their interactions), plus earlier work on 3D scene reconstruction.</p>
+    <div class="stats">
+      <div class="stat"><b>10</b><span>papers</span></div>
+      <div class="stat"><b>5</b><span>first / co-first author</span></div>
+      <div class="stat"><b>3</b><span>highlights &amp; spotlights</span></div>
+    </div>
+  </div>
+</section>
+<div class="container">
+  <div class="toolbar">
+    <div class="filters" role="group" aria-label="Filter publications">
+      <button class="filter active" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter" data-filter="first" aria-pressed="false">First author</button>
+      <button class="filter" data-filter="award" aria-pressed="false">Highlights</button>
+    </div>
+    <div class="ext-links">
+      <a class="pill" href="https://scholar.google.com/citations?user=yo6O6MMAAAAJ&hl=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.24 13.77 0 9.5 12 0l12 9.5-5.24 4.27A7.47 7.47 0 0 0 12 9.5a7.47 7.47 0 0 0-6.76 4.27ZM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14Z"/></svg>Google Scholar</a>
+      <a class="pill" href="https://dblp.org/pid/286/8249.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10l6 6-6 6H4z"/></svg>DBLP</a>
+      <a class="pill" href="https://www.researchgate.net/profile/Zhengdi-Yu" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="14" letter-spacing="-0.5" fill="currentColor">RG</text></svg>ResearchGate</a>
+    </div>
+  </div>
+  <div class="year-group"><div class="year-label">2026</div><div class="pubs"><article class="pub reveal" data-tags="all" id="liu2026handf">
+  <a class="pub-media" href="https://circle-group.github.io/research/HaNDF/" target="_blank" rel="noopener" tabindex="-1"><img src="../assets/media/handf.jpg" alt="HaNDF: Object-Conditioned Geometric Neural Hand Distance Fields" loading="lazy" decoding="async"></a>
+  <div class="pub-body">
+    <div class="pub-meta"><span class="venue">NeurIPS 2026</span></div>
+    <h3><a href="https://circle-group.github.io/research/HaNDF/" target="_blank" rel="noopener">HaNDF: Object-Conditioned Geometric Neural Hand Distance Fields</a></h3>
+    <p class="authors">Zuhao Liu, Melih Darcan, <b>Zhengdi Yu</b>, Riza Alp Guler, <a href="https://tolgabirdal.github.io/">Tolga Birdal</a></p>
+    <p class="tldr">An object-conditioned geometric hand pose prior for denoising, completion, generation and hand recovery.</p>
+    <div class="pub-links"><a class="pill" href="https://circle-group.github.io/research/HaNDF/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Project</a><a class="pill" href="https://arxiv.org/abs/2611.08578" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a><a class="pill" href="https://github.com/circle-group/HaNDF" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a><button class="pill" type="button" data-toggle="abs-liu2026handf" aria-expanded="false" aria-controls="abs-liu2026handf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>Abstract</button><button class="pill" type="button" data-toggle="bib-liu2026handf" aria-expanded="false" aria-controls="bib-liu2026handf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>BibTeX</button></div>
+    <div class="pub-extra" id="abs-liu2026handf"><p class="abstract">We propose HaNDF, object-conditional neural distance fields as data-driven priors for modeling the plausible hand–object configurations, in the product manifold of hand articulations. While recent unconditional generative priors showed success in modeling human pose, hands are versatile articulated bodies often found in interaction with other objects. This makes it crucial to develop a generative prior which can model the plausible hand poses conditioned on the object under interaction. To this end, our HaNDF proposes a geometry-aware, object-conditioned neural distance field, representing the plausible articulations in the zero-level set of a conditional field. We leverage tools from Riemannian geometry to (i) represent plausible hands in the zero level-set of an object-induced neural field, and (ii) project a given pose onto this field. Using HaNDF, we can also optimize for a plausible condition, determining the object under interaction. Our extensive evaluations demonstrate that our HaNDF provides a flexible and powerful prior for hand–object interaction, suitable for applications such as pose refinement, reconstruction under occlusion, and physically plausible manipulation synthesis.</p></div><div class="pub-extra bib" id="bib-liu2026handf"><button class="copy-btn" type="button">Copy</button><pre>@inproceedings{liu2026handf,
   title     = {{HaNDF}: Object-Conditioned Geometric Neural Hand Distance Fields},
   author    = {Liu, Zuhao and Darcan, Melih and Yu, Zhengdi and Guler, Riza Alp and Birdal, Tolga},
   booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
   year      = {2026}
-}</pre>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-
-				<!-- 2025 publications -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span6 offset3">
-						<h2>2025</h2>
-					</div>
-				</div>
-
-				<!-- 25' Dyn-HaMR -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<a href="https://circle-group.github.io/research/NRMF/">
-							<img class="dropshadow pull-right" alt="" src="/publications/publications/nrmf/overview.png" width="190" height="108" />
-						</a>
-					</div>
-					<div class="span8">
-						<a href="https://circle-group.github.io/research/NRMF/">
-							<strong>Geometric Neural Distance Fields for Learning Human Motion Priors</strong>
-						</a>
-						<br />						
-						<b>Zhengdi Yu</b>,
-						<a href="https://www.simofoti.com/">Simone Foti</a>, 
-						<a href="https://scholar.google.com/citations?user=C7DtSzYAAAAJ&hl=en">Linguang Zhang</a>, 
-						<a href="https://scholar.google.com/citations?user=GzX462kAAAAJ&hl=en">Amy Zhao</a>, 
-						<a href="https://scholar.google.com/citations?user=9HoiYnYAAAAJ&hl=en">Cem Keskin</a>, 
-						<a href="https://scholar.google.com/citations?user=QKOH5iYAAAAJ&hl=en&oi=ao">Stefanos Zafeiriou</a>, 
-						<a href="https://tolgabirdal.github.io/">Tolga Birdal</a>
-						<br />
-						<b style="color: rgba(255, 0, 0, 0.648);">CVPR 2026 Highlight (Top 12.3% of accepted papers selected)</b>
-						<br />
-						<em>"a novel 3D generative human motion prior that enables robust, temporally consistent, and physically plausible 3D motion recovery."</em>
-						<br />
-						<ul class="inline middot">
-							<li><em class="icon-home"></em> <a href="https://circle-group.github.io/research/NRMF/">project page</a></li>
-							<li><em class="icon-file"></em> <a href="https://arxiv.org/abs/2509.09667">paper</a></li>
-							<li>
-								<em class="icon-circle-info"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(yu2025nrmf);">abstract</a>
-								<pre id="yu2025nrmf" class="invisible_text">We introduce Neural Riemannian Motion Fields (NRMF), a novel 3D generative human motion prior that enables robust, temporally consistent, and physically plausible 3D motion recovery. Unlike existing VAE or diffusion-based methods, our higher-order motion prior explicitly models the human motion in the zero level set of a collection of neural distance fields (NDFs) corresponding to pose, transition (velocity), and acceleration dynamics. Our framework is rigorous in the sense that our NDFs are constructed on the product space of joint rotations, their angular velocities, and angular accelerations, respecting the geometry of the underlying articulations. We further introduce: (i) a novel adaptive-step hybrid algorithm for projecting onto the set of plausible motions, and (ii) a novel geometric integrator to "roll out" realistic motion trajectories during test-time-optimization and generation. Our experiments show significant and consistent gains: trained on the AMASS dataset, NRMF remarkably generalizes across multiple input modalities and to diverse tasks ranging from denoising to motion in-betweening and fitting to partial 2D / 3D observations.</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>	
-							<li><em class="icon-github"></em> <a href="https://github.com/ZhengdiYu/NRMF">source code</a></li>		
-							<li>
-								<em class="icon-bookmark"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(yu2025nrmf2);">bibtex</a>
-								<pre id="yu2025nrmf2" class="invisible_text">
-@article{yu2025nrmf,
+}</pre></div>
+  </div>
+</article>
+<article class="pub reveal" data-tags="all first award" id="yu2025nrmf">
+  <a class="pub-media" href="https://circle-group.github.io/research/NRMF/" target="_blank" rel="noopener" tabindex="-1"><img src="../assets/media/nrmf.jpg" alt="Geometric Neural Distance Fields for Learning Human Motion Priors" loading="lazy" decoding="async"></a>
+  <div class="pub-body">
+    <div class="pub-meta"><span class="venue">CVPR 2026</span><span class="badge"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>Highlight · top 12.3%</span></div>
+    <h3><a href="https://circle-group.github.io/research/NRMF/" target="_blank" rel="noopener">Geometric Neural Distance Fields for Learning Human Motion Priors</a></h3>
+    <p class="authors"><b>Zhengdi Yu</b>, <a href="https://www.simofoti.com/">Simone Foti</a>, <a href="https://scholar.google.com/citations?user=C7DtSzYAAAAJ&hl=en">Linguang Zhang</a>, <a href="https://scholar.google.com/citations?user=GzX462kAAAAJ&hl=en">Amy Zhao</a>, <a href="https://scholar.google.com/citations?user=9HoiYnYAAAAJ&hl=en">Cem Keskin</a>, <a href="https://scholar.google.com/citations?user=QKOH5iYAAAAJ&hl=en">Stefanos Zafeiriou</a>, <a href="https://tolgabirdal.github.io/">Tolga Birdal</a></p>
+    <p class="tldr">A higher-order generative human motion prior built from neural distance fields on the product space of rotations, velocities and accelerations, enabling robust, temporally consistent, physically plausible 3D motion recovery.</p>
+    <div class="pub-links"><a class="pill" href="https://circle-group.github.io/research/NRMF/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Project</a><a class="pill" href="https://arxiv.org/abs/2509.09667" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a><a class="pill" href="https://github.com/ZhengdiYu/NRMF" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a><button class="pill" type="button" data-toggle="abs-yu2025nrmf" aria-expanded="false" aria-controls="abs-yu2025nrmf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>Abstract</button><button class="pill" type="button" data-toggle="bib-yu2025nrmf" aria-expanded="false" aria-controls="bib-yu2025nrmf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>BibTeX</button></div>
+    <div class="pub-extra" id="abs-yu2025nrmf"><p class="abstract">We introduce Neural Riemannian Motion Fields (NRMF), a novel 3D generative human motion prior that enables robust, temporally consistent, and physically plausible 3D motion recovery. Unlike existing VAE or diffusion-based methods, our higher-order motion prior explicitly models the human motion in the zero level set of a collection of neural distance fields (NDFs) corresponding to pose, transition (velocity), and acceleration dynamics. Our framework is rigorous in the sense that our NDFs are constructed on the product space of joint rotations, their angular velocities, and angular accelerations, respecting the geometry of the underlying articulations. We further introduce: (i) a novel adaptive-step hybrid algorithm for projecting onto the set of plausible motions, and (ii) a novel geometric integrator to &quot;roll out&quot; realistic motion trajectories during test-time-optimization and generation. Our experiments show significant and consistent gains: trained on the AMASS dataset, NRMF remarkably generalizes across multiple input modalities and to diverse tasks ranging from denoising to motion in-betweening and fitting to partial 2D / 3D observations.</p></div><div class="pub-extra bib" id="bib-yu2025nrmf"><button class="copy-btn" type="button">Copy</button><pre>@article{yu2025nrmf,
   title={Geometric Neural Distance Fields for Learning Human Motion Priors},
   author={Yu, Zhengdi and Foti, Simone and Zhang, Linguang and Zhao, Amy and Keskin, Cem and Zafeiriou, Stefanos and Birdal, Tolga},
   journal={arXiv preprint arXiv:2509.09667},
   year={2025}
-}</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<!-- <li><em class="icon-chevron-right"></em> <a href="https://doi.org/10.31449/inf.v49i1.7259">DOI</a></li> -->
-						</ul>
-					</div>
-				</div>			
-
-				<!-- 25' Dyn-HaMR -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<a href="https://dyn-hamr.github.io/">
-							<img class="dropshadow pull-right" alt="" src="/publications/publications/dynhamr/wild.gif" width="190" height="108" />
-						</a>
-					</div>
-					<div class="span8">
-						<a href="https://dyn-hamr.github.io/">
-							<strong>Dyn-HaMR: Recovering 4D Interacting Hand Motion from a Dynamic Camera</strong>
-						</a>
-						<br />						
-						<b>Zhengdi Yu</b>,
-						<a href="https://scholar.google.com/citations?user=QKOH5iYAAAAJ&hl=en&oi=ao">Stefanos Zafeiriou</a>, 
-						<a href="https://tolgabirdal.github.io/">Tolga Birdal</a>
-						<br />
-						<b style="color: rgba(255, 0, 0, 0.648);">CVPR 2025 Highlight (Top 13.5% of accepted papers)</b>
-						<br />
-						<em>"the first approach to reconstruct 4D global hand motion from monocular videos recorded by dynamic cameras in the wild"</em>
-						<br />
-						<ul class="inline middot">
-							<li><em class="icon-home"></em> <a href="https://dyn-hamr.github.io/">project page</a></li>
-							<li><em class="icon-file"></em> <a href="https://arxiv.org/abs/2412.12861">paper</a></li>
-							<li>
-								<em class="icon-circle-info"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(yu2025dynhamr);">abstract</a>
-								<pre id="yu2025dynhamr" class="invisible_text">We propose Dyn-HaMR, to the best of our knowledge, the first approach to reconstruct 4D global hand motion from monocular videos recorded by dynamic cameras in the wild. Reconstructing accurate 3D hand meshes from monocular videos is a crucial task for understanding human behaviour, with significant applications in augmented and virtual reality (AR/VR). However, existing methods for monocular hand reconstruction typically rely on a weak perspective camera model, which simulates hand motion within a limited camera frustum. As a result, these approaches struggle to recover the full 3D global trajectory and often produce noisy or incorrect depth estimations, particularly when the video is captured by dynamic or moving cameras, which is common in egocentric scenarios. Our Dyn-HaMR consists of a multi-stage, multi-objective optimization pipeline, that factors in (i) simultaneous localization and mapping (SLAM) to robustly estimate relative camera motion, (ii) an interacting-hand prior for generative infilling and to refine the interaction dynamics, ensuring plausible recovery under (self-)occlusions, and (iii) hierarchical initialization through a combination of state-of-the-art hand tracking methods. Through extensive evaluations on both in-the-wild and indoor datasets, we show that our approach significantly outperforms state-of-the-art methods in terms of 4D global mesh recovery. This establishes a new benchmark for hand motion reconstruction from monocular video with moving cameras.</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>	
-							<li><em class="icon-github"></em> <a href="https://github.com/ZhengdiYu/Dyn-HaMR">source code</a></li>		
-							<li>
-								<em class="icon-bookmark"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(yu2025dynhamr2);">bibtex</a>
-								<pre id="yu2025dynhamr2" class="invisible_text">
-@inproceedings{yu2025dynhamr,
+}</pre></div>
+  </div>
+</article></div></div>
+<div class="year-group"><div class="year-label">2025</div><div class="pubs"><article class="pub reveal" data-tags="all first award" id="yu2025dynhamr">
+  <a class="pub-media" href="https://dyn-hamr.github.io/" target="_blank" rel="noopener" tabindex="-1"><video data-autoplay data-src="../assets/media/dynhamr.mp4" poster="../assets/media/dynhamr.jpg" muted loop playsinline preload="none" aria-label="Dyn-HaMR: Recovering 4D Interacting Hand Motion from a Dynamic Camera"></video></a>
+  <div class="pub-body">
+    <div class="pub-meta"><span class="venue">CVPR 2025</span><span class="badge"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>Highlight · top 13.5%</span></div>
+    <h3><a href="https://dyn-hamr.github.io/" target="_blank" rel="noopener">Dyn-HaMR: Recovering 4D Interacting Hand Motion from a Dynamic Camera</a></h3>
+    <p class="authors"><b>Zhengdi Yu</b>, <a href="https://scholar.google.com/citations?user=QKOH5iYAAAAJ&hl=en">Stefanos Zafeiriou</a>, <a href="https://tolgabirdal.github.io/">Tolga Birdal</a></p>
+    <p class="tldr">The first approach to reconstruct 4D global hand motion from monocular videos recorded by dynamic cameras in the wild.</p>
+    <div class="pub-links"><a class="pill" href="https://dyn-hamr.github.io/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Project</a><a class="pill" href="https://arxiv.org/abs/2412.12861" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a><a class="pill" href="https://github.com/ZhengdiYu/Dyn-HaMR" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a><button class="pill" type="button" data-toggle="abs-yu2025dynhamr" aria-expanded="false" aria-controls="abs-yu2025dynhamr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>Abstract</button><button class="pill" type="button" data-toggle="bib-yu2025dynhamr" aria-expanded="false" aria-controls="bib-yu2025dynhamr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>BibTeX</button></div>
+    <div class="pub-extra" id="abs-yu2025dynhamr"><p class="abstract">We propose Dyn-HaMR, to the best of our knowledge, the first approach to reconstruct 4D global hand motion from monocular videos recorded by dynamic cameras in the wild. Reconstructing accurate 3D hand meshes from monocular videos is a crucial task for understanding human behaviour, with significant applications in augmented and virtual reality (AR/VR). However, existing methods for monocular hand reconstruction typically rely on a weak perspective camera model, which simulates hand motion within a limited camera frustum. As a result, these approaches struggle to recover the full 3D global trajectory and often produce noisy or incorrect depth estimations, particularly when the video is captured by dynamic or moving cameras, which is common in egocentric scenarios. Our Dyn-HaMR consists of a multi-stage, multi-objective optimization pipeline, that factors in (i) simultaneous localization and mapping (SLAM) to robustly estimate relative camera motion, (ii) an interacting-hand prior for generative infilling and to refine the interaction dynamics, ensuring plausible recovery under (self-)occlusions, and (iii) hierarchical initialization through a combination of state-of-the-art hand tracking methods. Through extensive evaluations on both in-the-wild and indoor datasets, we show that our approach significantly outperforms state-of-the-art methods in terms of 4D global mesh recovery. This establishes a new benchmark for hand motion reconstruction from monocular video with moving cameras.</p></div><div class="pub-extra bib" id="bib-yu2025dynhamr"><button class="copy-btn" type="button">Copy</button><pre>@inproceedings{yu2025dynhamr,
   title={Dyn-HaMR: Recovering 4D Interacting Hand Motion from a Dynamic Camera},
   author={Yu, Zhengdi and Zafeiriou, Stefanos and Birdal, Tolga},
   booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
   month     = {June},
   year      = {2025},
-}</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<!-- <li><em class="icon-chevron-right"></em> <a href="https://doi.org/10.31449/inf.v49i1.7259">DOI</a></li> -->
-						</ul>
-					</div>
-				</div>								
-
-				<!-- 25' OphNet-3D -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<a href="https://ophnet-3d.github.io/">
-							<img class="dropshadow pull-right" alt="" src="/publications/publications/ophnet/ophnet3d.png" width="190" height="108" />
-						</a>
-					</div>
-					<div class="span8">
-						<a href="https://ophnet-3d.github.io/">
-							<strong>Towards Dynamic 3D Reconstruction of Hand-Instrument Interaction in Ophthalmic Surgery</strong>
-						</a>
-						<br />						
-						<a href="https://scholar.google.com/citations?user=a3EydJMAAAAJ&hl=en">Ming Hu*</a>, 
-						<b>Zhengdi Yu*</b>,
-						<a href="https://openreview.net/profile?id=~Feilong_Tang2">Feilong Tang</a>, 
-						<a href="https://openreview.net/profile?id=~Kaiwen_Chen4">Kaiwen Chen</a>, 
-						<a href="https://openreview.net/profile?id=~Yulong_Li7">Yulong Li</a>, 
-						<a href="https://imranrazzak.github.io/">Imran Razzak</a>, 
-						<a href="https://junjun2016.github.io/">Junjun He</a>, 
-						<a href="https://tolgabirdal.github.io/">Tolga Birdal</a>, 
-						<br />
-						<a href="https://openreview.net/profile?id=~Kaijing_Zhou1">Kaijing Zhou</a>, 
-						<a href="https://zongyuange.github.io/">Zongyuan Ge</a> (* equal contribution)
-						<br />
-						<b style="color: rgba(255, 0, 0, 0.648);">NeurIPS 2025 Spotlight</b>
-						<br />
-						<em>"the first extensive RGB-D dynamic 3D reconstruction dataset for ophthalmic surgery"</em>
-						<br />
-						<ul class="inline middot">
-							<li><em class="icon-home"></em> <a href="https://ophnet-3d.github.io/">project page</a></li>
-							<li><em class="icon-file"></em> <a href="https://arxiv.org/abs/2505.17677">paper</a></li>
-							<li>
-								<em class="icon-circle-info"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(hu2025ophnet_3d);">abstract</a>
-								<pre id="hu2025ophnet_3d" class="invisible_text">Accurate 3D reconstruction of hands and instruments is critical for vision-based analysis of ophthalmic microsurgery, yet progress has been hampered by the lack of realistic, large-scale datasets and reliable annotation tools. In this work, we introduce OphNet-3D, the first extensive RGB-D dynamic 3D reconstruction dataset for ophthalmic surgery, omprising 41 sequences from 40 surgeons and totaling 7.1 million frames, with fine-grained annotations of 12 surgical phases, 10 instrument categories, dense MANO hand meshes, and full 6-DoF instrument poses. To scalably produce high-fidelity labels, we design a multi-stage automatic annotation pipeline that integrates multi-view data observation, data-driven motion prior with cross-view geometric consistency and biomechanical constraints, along with a combination of collision-aware interaction constraints for instrument interactions. Building upon OphNet-3D, we establish two challenging benchmarks—bimanual hand pose estimation and hand–instrument interaction reconstruction—and propose two dedicated architectures: H-Net for dual-hand mesh recovery and OH-Net for joint reconstruction of two-hand–two-instrument interactions. These models leverage a novel spatial reasoning module with weak-perspective camera modeling and collision-aware center-based representation. Both architectures outperform existing methods by substantial margins, achieving improvements of over 2mm in Mean Per Joint Position Error (MPJPE) and up to 23% in ADD-S metrics for hand and instrument reconstruction, respectively.</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>	
-							<li><em class="icon-github"></em> <a href="https://github.com/minghu0830/OphNet-3D">source code</a></li>		
-							<li>
-								<em class="icon-bookmark"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(hu2025ophnet_3d2);">bibtex</a>
-								<pre id="hu2025ophnet_3d2" class="invisible_text">
-@misc{hu2025ophnet-3d,
+}</pre></div>
+  </div>
+</article>
+<article class="pub reveal" data-tags="all first award" id="hu2025ophnet_3d">
+  <a class="pub-media" href="https://ophnet-3d.github.io/" target="_blank" rel="noopener" tabindex="-1"><img src="../assets/media/ophnet.jpg" alt="Towards Dynamic 3D Reconstruction of Hand-Instrument Interaction in Ophthalmic Surgery" loading="lazy" decoding="async"></a>
+  <div class="pub-body">
+    <div class="pub-meta"><span class="venue">NeurIPS 2025</span><span class="badge"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"/></svg>Spotlight</span></div>
+    <h3><a href="https://ophnet-3d.github.io/" target="_blank" rel="noopener">Towards Dynamic 3D Reconstruction of Hand-Instrument Interaction in Ophthalmic Surgery</a></h3>
+    <p class="authors"><a href="https://scholar.google.com/citations?user=a3EydJMAAAAJ&hl=en">Ming Hu</a>*, <b>Zhengdi Yu</b>*, Feilong Tang, Kaiwen Chen, Yulong Li, <a href="https://imranrazzak.github.io/">Imran Razzak</a>, <a href="https://junjun2016.github.io/">Junjun He</a>, <a href="https://tolgabirdal.github.io/">Tolga Birdal</a>, Kaijing Zhou, <a href="https://zongyuange.github.io/">Zongyuan Ge</a> <span class="note">(* equal contribution)</span></p>
+    <p class="tldr">The first extensive RGB-D dynamic 3D reconstruction dataset for ophthalmic surgery: 7.1M frames with dense MANO hands and 6-DoF instrument poses.</p>
+    <div class="pub-links"><a class="pill" href="https://ophnet-3d.github.io/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Project</a><a class="pill" href="https://arxiv.org/abs/2505.17677" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a><a class="pill" href="https://github.com/minghu0830/OphNet-3D" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a><button class="pill" type="button" data-toggle="abs-hu2025ophnet_3d" aria-expanded="false" aria-controls="abs-hu2025ophnet_3d"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>Abstract</button><button class="pill" type="button" data-toggle="bib-hu2025ophnet_3d" aria-expanded="false" aria-controls="bib-hu2025ophnet_3d"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>BibTeX</button></div>
+    <div class="pub-extra" id="abs-hu2025ophnet_3d"><p class="abstract">Accurate 3D reconstruction of hands and instruments is critical for vision-based analysis of ophthalmic microsurgery, yet progress has been hampered by the lack of realistic, large-scale datasets and reliable annotation tools. In this work, we introduce OphNet-3D, the first extensive RGB-D dynamic 3D reconstruction dataset for ophthalmic surgery, comprising 41 sequences from 40 surgeons and totaling 7.1 million frames, with fine-grained annotations of 12 surgical phases, 10 instrument categories, dense MANO hand meshes, and full 6-DoF instrument poses. To scalably produce high-fidelity labels, we design a multi-stage automatic annotation pipeline that integrates multi-view data observation, data-driven motion prior with cross-view geometric consistency and biomechanical constraints, along with a combination of collision-aware interaction constraints for instrument interactions. Building upon OphNet-3D, we establish two challenging benchmarks—bimanual hand pose estimation and hand–instrument interaction reconstruction—and propose two dedicated architectures: H-Net for dual-hand mesh recovery and OH-Net for joint reconstruction of two-hand–two-instrument interactions. These models leverage a novel spatial reasoning module with weak-perspective camera modeling and collision-aware center-based representation. Both architectures outperform existing methods by substantial margins, achieving improvements of over 2mm in Mean Per Joint Position Error (MPJPE) and up to 23% in ADD-S metrics for hand and instrument reconstruction, respectively.</p></div><div class="pub-extra bib" id="bib-hu2025ophnet_3d"><button class="copy-btn" type="button">Copy</button><pre>@misc{hu2025ophnet-3d,
       title={Towards Dynamic 3D Reconstruction of Hand-Instrument Interaction in Ophthalmic Surgery}, 
-      author={Ming Hu and Zhendi Yu and Feilong Tang and Kaiwen Chen and Yulong Li and Imran Razzak and Junjun He and Tolga Birdal and Kaijing Zhou and Zongyuan Ge},
+      author={Ming Hu and Zhengdi Yu and Feilong Tang and Kaiwen Chen and Yulong Li and Imran Razzak and Junjun He and Tolga Birdal and Kaijing Zhou and Zongyuan Ge},
       year={2025},
       eprint={2505.17677},
       archivePrefix={arXiv},
       primaryClass={cs.CV},
       url={https://arxiv.org/abs/2505.17677}, 
-}</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<!-- <li><em class="icon-chevron-right"></em> <a href="https://doi.org/10.31449/inf.v49i1.7259">DOI</a></li> -->
-						</ul>
-					</div>
-				</div>								
-
-				<!-- 2024 publications -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span6 offset3">
-						<h2>2024</h2>
-					</div>
-				</div>
-
-				<!-- 24' SignAvatars -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<a href="https://signavatars.github.io/">
-							<img class="dropshadow pull-right" alt="" src="/publications/publications/signavatars/teaser.png" width="190" height="108" />
-						</a>
-					</div>
-					<div class="span8">
-						<a href="https://signavatars.github.io/">
-							<strong>SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark</strong>
-						</a>
-						<br />						
-						<b>Zhengdi Yu</b>,
-						<a href="https://shaoli-huang.github.io/">Shaoli Huang*</a>,
-						<a href="https://cyk990422.github.io/YongkangCheng.github.io/">Yongkang Cheng</a>,
-						<a href="https://tolgabirdal.github.io/">Tolga Birdal</a>
-						<br />
-						<em><b>ECCV 2024</b></em>
-						<br />
-						<em>"the first large-scale 3D sign language holistic motion dataset and benchmark"</em>
-						<br />
-						<ul class="inline middot">
-							<li><em class="icon-home"></em> <a href="https://signavatars.github.io/">project page</a></li>
-							<li><em class="icon-file"></em> <a href="https://arxiv.org/abs/2310.20436">paper</a></li>
-							<li>
-								<em class="icon-circle-info"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(yu2024signavatars);">abstract</a>
-								<pre id="yu2024signavatars" class="invisible_text">We present SignAvatars, the first large-scale, multi-prompt 3D sign language (SL) motion dataset designed to bridge the communication gap for Deaf and hard-of-hearing individuals. While there has been an exponentially growing number of research regarding digital communication, the majority of existing communication technologies primarily cater to spoken or written languages, instead of SL, the essential communication method for Deaf and hard-of-hearing communities. Existing SL datasets, dictionaries, and sign language production (SLP) methods are typically limited to 2D as annotating 3D models and avatars for SL is usually an entirely manual and labor-intensive process conducted by SL experts, often resulting in unnatural avatars. In response to these challenges, we compile and curate the SignAvatars dataset, which comprises 70,000 videos from 153 signers, totaling 8.34 million frames, covering both isolated signs and continuous, co-articulated signs, with multiple prompts including HamNoSys, spoken language, and words. To yield 3D holistic annotations, including meshes and biomechanically-valid poses of body, hands, and face, as well as 2D and 3D keypoints, we introduce an automated annotation pipeline operating on our large corpus of SL videos. SignAvatars facilitates various tasks such as 3D sign language recognition (SLR) and the novel 3D SL production (SLP) from diverse inputs like text scripts, individual words, and HamNoSys notation. Hence, to evaluate the potential of SignAvatars, we further propose a unified benchmark of 3D SL holistic motion production. We believe that this work is a significant step forward towards bringing the digital world to the Deaf and hard-of-hearing communities as well as people interacting with them.</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<li><em class="icon-github"></em> <a href="https://github.com/ZhengdiYu/SignAvatars">source code</a></li>
-							<li><em class="icon-briefcase"></em> <a href="https://docs.google.com/forms/d/e/1FAIpQLSc6xQJJMf_R4xJ1sIwDL6FBIYw4HbVVv_HUgCqeiguWX5XGPg/viewform">dataset</a></li>
-							
-							<li>
-								<em class="icon-bookmark"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(yu2024signavatars2);">bibtex</a>
-								<pre id="yu2024signavatars2" class="invisible_text">
-@inproceedings{yu2024signavatars,
+}</pre></div>
+  </div>
+</article></div></div>
+<div class="year-group"><div class="year-label">2024</div><div class="pubs"><article class="pub reveal" data-tags="all first" id="yu2024signavatars">
+  <a class="pub-media" href="https://signavatars.github.io/" target="_blank" rel="noopener" tabindex="-1"><img src="../assets/media/signavatars.jpg" alt="SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark" loading="lazy" decoding="async"></a>
+  <div class="pub-body">
+    <div class="pub-meta"><span class="venue">ECCV 2024</span></div>
+    <h3><a href="https://signavatars.github.io/" target="_blank" rel="noopener">SignAvatars: A Large-scale 3D Sign Language Holistic Motion Dataset and Benchmark</a></h3>
+    <p class="authors"><b>Zhengdi Yu</b>, <a href="https://shaoli-huang.github.io/">Shaoli Huang</a>&dagger;, <a href="https://cyk990422.github.io/YongkangCheng.github.io/">Yongkang Cheng</a>, <a href="https://tolgabirdal.github.io/">Tolga Birdal</a> <span class="note">(&dagger; corresponding author)</span></p>
+    <p class="tldr">The first large-scale 3D sign language holistic motion dataset and benchmark: 70k videos, 153 signers, 8.34M frames.</p>
+    <div class="pub-links"><a class="pill" href="https://signavatars.github.io/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Project</a><a class="pill" href="https://arxiv.org/abs/2310.20436" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a><a class="pill" href="https://github.com/ZhengdiYu/SignAvatars" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a><a class="pill" href="https://docs.google.com/forms/d/e/1FAIpQLSc6xQJJMf_R4xJ1sIwDL6FBIYw4HbVVv_HUgCqeiguWX5XGPg/viewform" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.66 3.58 3 8 3s8-1.34 8-3v-13M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>Dataset</a><button class="pill" type="button" data-toggle="abs-yu2024signavatars" aria-expanded="false" aria-controls="abs-yu2024signavatars"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>Abstract</button><button class="pill" type="button" data-toggle="bib-yu2024signavatars" aria-expanded="false" aria-controls="bib-yu2024signavatars"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>BibTeX</button></div>
+    <div class="pub-extra" id="abs-yu2024signavatars"><p class="abstract">We present SignAvatars, the first large-scale, multi-prompt 3D sign language (SL) motion dataset designed to bridge the communication gap for Deaf and hard-of-hearing individuals. While there has been an exponentially growing number of research regarding digital communication, the majority of existing communication technologies primarily cater to spoken or written languages, instead of SL, the essential communication method for Deaf and hard-of-hearing communities. Existing SL datasets, dictionaries, and sign language production (SLP) methods are typically limited to 2D as annotating 3D models and avatars for SL is usually an entirely manual and labor-intensive process conducted by SL experts, often resulting in unnatural avatars. In response to these challenges, we compile and curate the SignAvatars dataset, which comprises 70,000 videos from 153 signers, totaling 8.34 million frames, covering both isolated signs and continuous, co-articulated signs, with multiple prompts including HamNoSys, spoken language, and words. To yield 3D holistic annotations, including meshes and biomechanically-valid poses of body, hands, and face, as well as 2D and 3D keypoints, we introduce an automated annotation pipeline operating on our large corpus of SL videos. SignAvatars facilitates various tasks such as 3D sign language recognition (SLR) and the novel 3D SL production (SLP) from diverse inputs like text scripts, individual words, and HamNoSys notation. Hence, to evaluate the potential of SignAvatars, we further propose a unified benchmark of 3D SL holistic motion production. We believe that this work is a significant step forward towards bringing the digital world to the Deaf and hard-of-hearing communities as well as people interacting with them.</p></div><div class="pub-extra bib" id="bib-yu2024signavatars"><button class="copy-btn" type="button">Copy</button><pre>@inproceedings{yu2024signavatars,
   title={SignAvatars: A large-scale 3D sign language holistic motion dataset and benchmark},
   author={Yu, Zhengdi and Huang, Shaoli and Cheng, Yongkang and Birdal, Tolga},
   booktitle={Proceedings of the European Conference on Computer Vision (ECCV)},
   pages={1--19},
   year={2024}
-}</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<!-- <li><em class="icon-chevron-right"></em> <a href="https://doi.org/10.1109/TPAMI.2022.3174603">DOI</a></li> -->
-						</ul>
-					</div>
-				</div>				
-
-
-				
-				<!-- 24' U3ds3 -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<a href="https://arxiv.org/abs/2311.06018">
-							<img class="dropshadow pull-right" alt="" src="/publications/publications/U3ds3/u3ds3.gif" width="190" height="108" />
-						</a>
-					</div>
-					<div class="span8">
-						<a href="https://arxiv.org/abs/2311.06018">
-							<strong>U3DS³: Unsupervised 3D Semantic Scene Segmentation</strong>
-						</a>
-						<br />		
-						Jiaxu Liu,				
-						<b>Zhengdi Yu</b>,
-						<a href="http://hubertshum.com/">Hubert P. H. Shum</a>,
-						<a href="https://breckon.org/toby/">Toby P. Breckon</a>
-						<br />
-						<em><b>WACV 2024</b></em>
-						<br />
-						<em>"the first attempt towards unsupervised 3D semantic segmentation via region growing."</em>
-						<br />
-						<ul class="inline middot">
-							<!-- <li><em class="icon-home"></em> <a href="https://signavatars.github.io/">project page</a></li> -->
-							<li><em class="icon-file"></em> <a href="https://arxiv.org/abs/2311.06018">paper</a></li>
-							<li>
-								<em class="icon-circle-info"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(liu2024u3ds3);">abstract</a>
-								<pre id="liu2024u3ds3" class="invisible_text">Contemporary point cloud segmentation approaches largely rely on richly annotated 3D training data. However, it is both time-consuming and challenging to obtain consistently accurate annotations for such 3D scene data. Moreover, there is still a lack of investigation into fully unsupervised scene segmentation for point clouds, especially for holistic 3D scenes. This paper presents \oursnospace, as a step towards completely unsupervised point cloud segmentation for any holistic 3D scenes. To achieve this, \ours leverages a generalized unsupervised segmentation method for both object and background across both indoor and outdoor static 3D point clouds with no requirement for model pre-training, by leveraging only the inherent information of the point cloud to achieve full 3D scene segmentation. The initial step of our proposed approach involves generating superpoints based on the geometric characteristics of each scene. Subsequently, it undergoes a learning process through a spatial clustering-based methodology, followed by iterative training using pseudo-labels generated in accordance with the cluster centroids. Moreover, by leveraging the invariance and equivariance of the volumetric representations, we apply the geometric transformation on voxelized features to provide two sets of descriptors for robust representation learning. Finally, our evaluation provides state-of-the-art results on the ScanNet and SemanticKITTI, and competitive results on the S3DIS, benchmark datasets.</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<!-- <li><em class="icon-github"></em> <a href="https://github.com/ZhengdiYu/SignAvatars">source code</a></li> -->
-							<!-- <li><em class="icon-briefcase"></em> <a href="https://docs.google.com/forms/d/e/1FAIpQLSc6xQJJMf_R4xJ1sIwDL6FBIYw4HbVVv_HUgCqeiguWX5XGPg/viewform">dataset</a></li> -->
-							<li><em class="icon-youtube"></em> <a href="https://www.youtube.com/embed/X_NLmoh5Q0c">video</a></li>
-							<li>
-								<em class="icon-bookmark"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(liu2024u3ds32);">bibtex</a>
-								<pre id="liu2024u3ds32" class="invisible_text">
-@inproceedings{liu2024u3ds3,
+}</pre></div>
+  </div>
+</article>
+<article class="pub reveal" data-tags="all" id="liu2024u3ds3">
+  <a class="pub-media" href="https://arxiv.org/abs/2311.06018" target="_blank" rel="noopener" tabindex="-1"><video data-autoplay data-src="../assets/media/u3ds3.mp4" poster="../assets/media/u3ds3.jpg" muted loop playsinline preload="none" aria-label="U3DS³: Unsupervised 3D Semantic Scene Segmentation"></video></a>
+  <div class="pub-body">
+    <div class="pub-meta"><span class="venue">WACV 2024</span></div>
+    <h3><a href="https://arxiv.org/abs/2311.06018" target="_blank" rel="noopener">U3DS³: Unsupervised 3D Semantic Scene Segmentation</a></h3>
+    <p class="authors">Jiaxu Liu, <b>Zhengdi Yu</b>, <a href="http://hubertshum.com/">Hubert P. H. Shum</a>, <a href="https://breckon.org/toby/">Toby P. Breckon</a></p>
+    <p class="tldr">The first attempt towards fully unsupervised 3D semantic segmentation of holistic scenes via region growing.</p>
+    <div class="pub-links"><a class="pill" href="https://arxiv.org/abs/2311.06018" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a><a class="pill" href="https://www.youtube.com/watch?v=X_NLmoh5Q0c" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z" fill="currentColor"/></svg>Video</a><a class="pill" href="https://ieeexplore.ieee.org/document/10484048" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5"/><path d="M14 10a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5"/></svg>DOI</a><button class="pill" type="button" data-toggle="abs-liu2024u3ds3" aria-expanded="false" aria-controls="abs-liu2024u3ds3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>Abstract</button><button class="pill" type="button" data-toggle="bib-liu2024u3ds3" aria-expanded="false" aria-controls="bib-liu2024u3ds3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>BibTeX</button></div>
+    <div class="pub-extra" id="abs-liu2024u3ds3"><p class="abstract">Contemporary point cloud segmentation approaches largely rely on richly annotated 3D training data. However, it is both time-consuming and challenging to obtain consistently accurate annotations for such 3D scene data. Moreover, there is still a lack of investigation into fully unsupervised scene segmentation for point clouds, especially for holistic 3D scenes. This paper presents U3DS³, as a step towards completely unsupervised point cloud segmentation for any holistic 3D scenes. To achieve this, U3DS³ leverages a generalized unsupervised segmentation method for both object and background across both indoor and outdoor static 3D point clouds with no requirement for model pre-training, by leveraging only the inherent information of the point cloud to achieve full 3D scene segmentation. The initial step of our proposed approach involves generating superpoints based on the geometric characteristics of each scene. Subsequently, it undergoes a learning process through a spatial clustering-based methodology, followed by iterative training using pseudo-labels generated in accordance with the cluster centroids. Moreover, by leveraging the invariance and equivariance of the volumetric representations, we apply the geometric transformation on voxelized features to provide two sets of descriptors for robust representation learning. Finally, our evaluation provides state-of-the-art results on the ScanNet and SemanticKITTI, and competitive results on the S3DIS, benchmark datasets.</p></div><div class="pub-extra bib" id="bib-liu2024u3ds3"><button class="copy-btn" type="button">Copy</button><pre>@inproceedings{liu2024u3ds3,
   title={U3ds3: Unsupervised 3d semantic scene segmentation},
   author={Liu, Jiaxu and Yu, Zhengdi and Breckon, Toby P and Shum, Hubert PH},
   booktitle={Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision},
   pages={3759--3768},
   year={2024}
-}</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-											</li>
-											<li><em class="icon-chevron-right"></em> <a href="https://ieeexplore.ieee.org/document/10484048">DOI</a></li>
-										</ul>
-									</div>
-								</div>			
-
-
-
-				<!-- 24' decomp -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<a href="https://arxiv.org/abs/2305.18743">
-							<img class="dropshadow pull-right" alt="" src="/publications/publications/decomp/decomp.png" width="190" height="108" />
-						</a>
-					</div>
-					<div class="span8">
-						<a href="https://arxiv.org/abs/2305.18743">
-							<strong>Decomposable human motion prior for video pose estimation via adversarial training</strong>
-						</a>
-						<br />			
-						Wenshuo Chen,			
-						<a href="https://scholar.google.com/citations?user=C1mGOWIAAAAJ&hl=zh-CN">Xiang Zhou</a>,
-						<b>Zhengdi Yu</b>,
-						Weixi Gu,
-						<a href="https://www.sigs.tsinghua.edu.cn/zk_en/main.htm">Kai Zhang</a>
-						<br />
-						<em><b>FICC 2024</b></em>
-						<br />
-						<em>"an adversarial framework that decomposes holistic motion priors into independent joint-wise priors"</em>
-						<br />
-						<ul class="inline middot">
-							<li><em class="icon-file"></em> <a href="https://arxiv.org/abs/2305.18743">paper</a></li>
-							<li>
-								<em class="icon-circle-info"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(chen2024decomposed);">abstract</a>
-								<pre id="chen2024decomposed" class="invisible_text">Estimating human pose from video is a task that receives considerable attention due to its applicability in numerous 3D fields. The complexity of prior knowledge of human body movements poses a challenge to neural network models in the task of regressing keypoints. In this paper, we address this problem by incorporating motion prior in an adversarial way. Different from previous methods, we propose to decompose holistic motion prior to joint motion prior, making it easier for neural networks to learn from prior knowledge thereby boosting the performance on the task. We also utilize a novel regularization loss to balance accuracy and smoothness introduced by motion prior. Our method achieves 9% lower PA-MPJPE and 29% lower acceleration error than previous methods tested on 3DPW. The estimator proves its robustness by achieving impressive performance on in-the-wild dataset.</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<li>
-								<em class="icon-bookmark"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(chen2024decomposed2);">bibtex</a>
-								<pre id="chen2024decomposed2" class="invisible_text">
-@inproceedings{chen2024decomposed,
+}</pre></div>
+  </div>
+</article>
+<article class="pub reveal" data-tags="all" id="chen2024decomposed">
+  <a class="pub-media" href="https://arxiv.org/abs/2305.18743" target="_blank" rel="noopener" tabindex="-1"><img src="../assets/media/decomp.jpg" alt="Decomposable Human Motion Prior for Video Pose Estimation via Adversarial Training" loading="lazy" decoding="async"></a>
+  <div class="pub-body">
+    <div class="pub-meta"><span class="venue">FICC 2024</span></div>
+    <h3><a href="https://arxiv.org/abs/2305.18743" target="_blank" rel="noopener">Decomposable Human Motion Prior for Video Pose Estimation via Adversarial Training</a></h3>
+    <p class="authors">Wenshuo Chen, <a href="https://scholar.google.com/citations?user=C1mGOWIAAAAJ&hl=zh-CN">Xiang Zhou</a>, <b>Zhengdi Yu</b>, Weixi Gu, <a href="https://www.sigs.tsinghua.edu.cn/zk_en/main.htm">Kai Zhang</a></p>
+    <p class="tldr">An adversarial framework that decomposes holistic motion priors into independent joint-wise priors.</p>
+    <div class="pub-links"><a class="pill" href="https://arxiv.org/abs/2305.18743" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a><button class="pill" type="button" data-toggle="abs-chen2024decomposed" aria-expanded="false" aria-controls="abs-chen2024decomposed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>Abstract</button><button class="pill" type="button" data-toggle="bib-chen2024decomposed" aria-expanded="false" aria-controls="bib-chen2024decomposed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>BibTeX</button></div>
+    <div class="pub-extra" id="abs-chen2024decomposed"><p class="abstract">Estimating human pose from video is a task that receives considerable attention due to its applicability in numerous 3D fields. The complexity of prior knowledge of human body movements poses a challenge to neural network models in the task of regressing keypoints. In this paper, we address this problem by incorporating motion prior in an adversarial way. Different from previous methods, we propose to decompose holistic motion prior to joint motion prior, making it easier for neural networks to learn from prior knowledge thereby boosting the performance on the task. We also utilize a novel regularization loss to balance accuracy and smoothness introduced by motion prior. Our method achieves 9% lower PA-MPJPE and 29% lower acceleration error than previous methods tested on 3DPW. The estimator proves its robustness by achieving impressive performance on in-the-wild dataset.</p></div><div class="pub-extra bib" id="bib-chen2024decomposed"><button class="copy-btn" type="button">Copy</button><pre>@inproceedings{chen2024decomposed,
   title={Decomposed Human Motion Prior for Video Pose Estimation via Adversarial Training},
   author={Chen, Wenshuo and Zhou, Xiang and Yu, Zhengdi and Gu, Weixi and Zhang, Kai},
   booktitle={Future of Information and Communication Conference},
   pages={516--525},
   year={2024},
   organization={Springer}
-}</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<!-- <li><em class="icon-chevron-right"></em> <a href="https://doi.org/10.1109/TPAMI.2022.3174603">DOI</a></li> -->
-						</ul>
-					</div>
-				</div>				
-
-				<!-- 2023 publications -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span6 offset3">
-						<h2>2023</h2>
-					</div>
-				</div>
-
-				<!-- 23' ACR -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<a href="https://semanticdh.github.io/ACR/">
-							<img class="dropshadow pull-right" alt="" src="/publications/publications/acr/acr.gif" width="190" height="108" />
-						</a>
-					</div>
-					<div class="span8">
-						<a href="https://semanticdh.github.io/ACR/">
-							<strong>ACR: Attention Collaboration-based Regressor for Arbitrary Two-Hand Reconstruction</strong>
-						</a>
-						<br />						
-						<b>Zhengdi Yu</b>,
-						<a href="https://shaoli-huang.github.io/">Shaoli Huang*</a>,
-						<a href="http://fangchen.org/">Chen Fang</a>,
-						<a href="https://breckon.org/toby/research/">Toby P. Breckon</a>,
-						<a href="https://juewang725.github.io/">Jue Wang</a>
-						<br />
-						<em><b>CVPR 2023</b></em>
-						<br />
-						<em>"the first one-stage arbitrary hand reconstruction method using only a monocular RGB image as input."</em>
-						<br />
-						<ul class="inline middot">
-							<li><em class="icon-home"></em> <a href="https://semanticdh.github.io/ACR/">project page</a></li>
-							<li><em class="icon-file"></em> <a href="https://arxiv.org/abs/2303.05938">paper</a></li>
-							<li><em class="icon-file"></em> <a href="https://semanticdh.github.io/ACR/static/pdfs/supplementary_material.pdf">supplemental material</a></li>
-							<li>
-								<em class="icon-circle-info"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(yu2023acr);">abstract</a>
-								<pre id="yu2023acr" class="invisible_text">Reconstructing two hands from monocular RGB images is challenging due to frequent occlusion and mutual confusion. Existing methods mainly learn an entangled representation to encode two interacting hands, which are incredibly fragile to impaired interaction, such as truncated hands, separate hands, or external occlusion. This paper presents ACR (Attention Collaboration-based Regressor), which makes the first attempt to reconstruct hands in arbitrary scenarios. To achieve this, ACR explicitly mitigates interdependencies between hands and between parts by leveraging center and part-based attention for feature extraction. However, reducing interdependence helps release the input constraint while weakening the mutual reasoning about reconstructing the interacting hands. Thus, based on center attention, ACR also learns cross-hand prior that handle the interacting hands better. We evaluate our method on various types of hand reconstruction datasets. Our method significantly outperforms the best interacting-hand approaches on the InterHand2.6M dataset while yielding comparable performance with the state-of-the-art single-hand methods on the FreiHand dataset. More qualitative results on in-the-wild and hand-object interaction datasets and web images/videos further demonstrate the effectiveness of our approach for arbitrary hand reconstruction. Our code is available at https://github.com/ZhengdiYu/Arbitrary-Hands-3D-Reconstruction.</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<li><em class="icon-github"></em> <a href="https://github.com/ZhengdiYu/Arbitrary-Hands-3D-Reconstruction">source code</a></li>
-							<!-- <li><em class="icon-briefcase"></em> <a href="/publications/publications/acr#dataset">dataset</a></li> -->
-							<li>
-								<em class="icon-bookmark"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(yu2023acr2);">bibtex</a>
-								<pre id="yu2023acr2" class="invisible_text">
-@inproceedings{yu2023acr,
+}</pre></div>
+  </div>
+</article></div></div>
+<div class="year-group"><div class="year-label">2023</div><div class="pubs"><article class="pub reveal" data-tags="all first" id="yu2023acr">
+  <a class="pub-media" href="https://semanticdh.github.io/ACR/" target="_blank" rel="noopener" tabindex="-1"><video data-autoplay data-src="../assets/media/acr.mp4" poster="../assets/media/acr.jpg" muted loop playsinline preload="none" aria-label="ACR: Attention Collaboration-based Regressor for Arbitrary Two-Hand Reconstruction"></video></a>
+  <div class="pub-body">
+    <div class="pub-meta"><span class="venue">CVPR 2023</span></div>
+    <h3><a href="https://semanticdh.github.io/ACR/" target="_blank" rel="noopener">ACR: Attention Collaboration-based Regressor for Arbitrary Two-Hand Reconstruction</a></h3>
+    <p class="authors"><b>Zhengdi Yu</b>, <a href="https://shaoli-huang.github.io/">Shaoli Huang</a>&dagger;, <a href="http://fangchen.org/">Chen Fang</a>, <a href="https://breckon.org/toby/">Toby P. Breckon</a>, <a href="https://juewang725.github.io/">Jue Wang</a> <span class="note">(&dagger; corresponding author)</span></p>
+    <p class="tldr">The first one-stage arbitrary hand reconstruction method using only a monocular RGB image as input.</p>
+    <div class="pub-links"><a class="pill" href="https://semanticdh.github.io/ACR/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Project</a><a class="pill" href="https://arxiv.org/abs/2303.05938" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a><a class="pill" href="https://semanticdh.github.io/ACR/static/pdfs/supplementary_material.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Supp.</a><a class="pill" href="https://github.com/ZhengdiYu/Arbitrary-Hands-3D-Reconstruction" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a><button class="pill" type="button" data-toggle="abs-yu2023acr" aria-expanded="false" aria-controls="abs-yu2023acr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>Abstract</button><button class="pill" type="button" data-toggle="bib-yu2023acr" aria-expanded="false" aria-controls="bib-yu2023acr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>BibTeX</button></div>
+    <div class="pub-extra" id="abs-yu2023acr"><p class="abstract">Reconstructing two hands from monocular RGB images is challenging due to frequent occlusion and mutual confusion. Existing methods mainly learn an entangled representation to encode two interacting hands, which are incredibly fragile to impaired interaction, such as truncated hands, separate hands, or external occlusion. This paper presents ACR (Attention Collaboration-based Regressor), which makes the first attempt to reconstruct hands in arbitrary scenarios. To achieve this, ACR explicitly mitigates interdependencies between hands and between parts by leveraging center and part-based attention for feature extraction. However, reducing interdependence helps release the input constraint while weakening the mutual reasoning about reconstructing the interacting hands. Thus, based on center attention, ACR also learns cross-hand prior that handle the interacting hands better. We evaluate our method on various types of hand reconstruction datasets. Our method significantly outperforms the best interacting-hand approaches on the InterHand2.6M dataset while yielding comparable performance with the state-of-the-art single-hand methods on the FreiHand dataset. More qualitative results on in-the-wild and hand-object interaction datasets and web images/videos further demonstrate the effectiveness of our approach for arbitrary hand reconstruction. Our code is available at https://github.com/ZhengdiYu/Arbitrary-Hands-3D-Reconstruction.</p></div><div class="pub-extra bib" id="bib-yu2023acr"><button class="copy-btn" type="button">Copy</button><pre>@inproceedings{yu2023acr,
   title = {ACR: Attention Collaboration-based Regressor for Arbitrary Two-Hand Reconstruction},
   author = {Yu, Zhengdi and Huang, Shaoli and Chen, Fang and Breckon, Toby P. and Wang, Jue},
   booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
   month     = {June},
   year      = {2023}
-  }</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<!-- <li><em class="icon-chevron-right"></em> <a href="https://doi.org/10.1109/TVCG.2020.2988466">DOI</a></li> -->
-						</ul>
-					</div>
-				</div>				
-
-				<!-- 2022 publications -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span6 offset3">
-						<h2>2022</h2>
-					</div>
-				</div>
-
-				<!-- 23' RangeUDF -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<a href="https://github.com/ZhengdiYu/RangeUDF">
-							<img class="dropshadow pull-right" alt="" src="/publications/publications/rangeudf/rangeudf.gif" width="190" height="108" />
-						</a>
-					</div>
-					<div class="span8">
-						<a href="https://github.com/ZhengdiYu/RangeUDF">
-							<strong>RangeUDF: Semantic Surface Reconstruction from 3D Point Clouds</strong>
-						</a>
-						<br />		
-						<a href="https://bingcs.github.io/">Bing Wang</a>,				
-						<b>Zhengdi Yu</b>,
-						<a href="https://yang7879.github.io/">Bo Yang</a>,
-						<a href="https://sites.google.com/site/firmamentqj/">Jie Qin</a>,
-						<a href="https://breckon.org/toby/research/">Toby P. Breckon</a>,
-						<a href="https://scholar.google.com/citations?user=z84rLjoAAAAJ&hl=en">Lin Shao</a>,
-						<a href="https://www.cs.ox.ac.uk/people/niki.trigoni/">Niki Trigoni</a>, 
-						<a href="https://www.cs.ox.ac.uk/people/andrew.markham/">Andrew Markham</a>
-						<br />
-						<em><b>arXiv 2023</b></em>
-						<br />
-						<em>"a new implicit network to recover the geometry and semantics of continuous 3D scene surfaces from point clouds."</em>
-						<br />
-						<ul class="inline middot">
-							<li><em class="icon-home"></em> <a href="https://github.com/ZhengdiYu/RangeUDF">project page</a></li>
-							<li><em class="icon-file"></em> <a href="https://arxiv.org/abs/2204.09138">paper</a></li>
-							<!-- <li><em class="icon-file"></em> <a href="https://semanticdh.github.io/ACR/static/pdfs/supplementary_material.pdf">supplemental material</a></li> -->
-							<li>
-								<em class="icon-circle-info"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(wang2022rangeudf);">abstract</a>
-								<pre id="wang2022rangeudf" class="invisible_text">We present RangeUDF, a new implicit representation based framework to recover the geometry and semantics of continuous 3D scene surfaces from point clouds. Unlike occupancy fields or signed distance fields which can only model closed 3D surfaces, our approach is not restricted to any type of topology. Being different from the existing unsigned distance fields, our framework does not suffer from any surface ambiguity. In addition, our RangeUDF can jointly estimate precise semantics for continuous surfaces. The key to our approach is a range-aware unsigned distance function together with a surface-oriented semantic segmentation module. Extensive experiments show that RangeUDF clearly surpasses state-of-the-art approaches for surface reconstruction on four point cloud datasets. Moreover, RangeUDF demonstrates superior generalization capability across multiple unseen datasets, which is nearly impossible for all existing approaches.</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<li><em class="icon-github"></em> <a href="https://github.com/ZhengdiYu/RangeUDF">source code</a></li>
-							<!-- <li><em class="icon-briefcase"></em> <a href="/publications/publications/acr#dataset">dataset</a></li> -->
-							<li>
-								<em class="icon-bookmark"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(wang2022rangeudf2);">bibtex</a>
-								<pre id="wang2022rangeudf2" class="invisible_text">
-@article{wang2022rangeudf,
+  }</pre></div>
+  </div>
+</article></div></div>
+<div class="year-group"><div class="year-label">2022</div><div class="pubs"><article class="pub reveal" data-tags="all" id="wang2022rangeudf">
+  <a class="pub-media" href="https://arxiv.org/abs/2204.09138" target="_blank" rel="noopener" tabindex="-1"><video data-autoplay data-src="../assets/media/rangeudf.mp4" poster="../assets/media/rangeudf.jpg" muted loop playsinline preload="none" aria-label="RangeUDF: Semantic Surface Reconstruction from 3D Point Clouds"></video></a>
+  <div class="pub-body">
+    <div class="pub-meta"><span class="venue">arXiv 2022</span></div>
+    <h3><a href="https://arxiv.org/abs/2204.09138" target="_blank" rel="noopener">RangeUDF: Semantic Surface Reconstruction from 3D Point Clouds</a></h3>
+    <p class="authors"><a href="https://bingcs.github.io/">Bing Wang</a>, <b>Zhengdi Yu</b>, <a href="https://yang7879.github.io/">Bo Yang</a>, <a href="https://sites.google.com/site/firmamentqj/">Jie Qin</a>, <a href="https://breckon.org/toby/">Toby P. Breckon</a>, <a href="https://scholar.google.com/citations?user=z84rLjoAAAAJ&hl=en">Lin Shao</a>, <a href="https://www.cs.ox.ac.uk/people/niki.trigoni/">Niki Trigoni</a>, <a href="https://www.cs.ox.ac.uk/people/andrew.markham/">Andrew Markham</a></p>
+    <p class="tldr">An implicit network recovering both geometry and semantics of continuous 3D scene surfaces from point clouds.</p>
+    <div class="pub-links"><a class="pill" href="https://arxiv.org/abs/2204.09138" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a><a class="pill" href="https://github.com/ZhengdiYu/RangeUDF" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a><button class="pill" type="button" data-toggle="abs-wang2022rangeudf" aria-expanded="false" aria-controls="abs-wang2022rangeudf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>Abstract</button><button class="pill" type="button" data-toggle="bib-wang2022rangeudf" aria-expanded="false" aria-controls="bib-wang2022rangeudf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>BibTeX</button></div>
+    <div class="pub-extra" id="abs-wang2022rangeudf"><p class="abstract">We present RangeUDF, a new implicit representation based framework to recover the geometry and semantics of continuous 3D scene surfaces from point clouds. Unlike occupancy fields or signed distance fields which can only model closed 3D surfaces, our approach is not restricted to any type of topology. Being different from the existing unsigned distance fields, our framework does not suffer from any surface ambiguity. In addition, our RangeUDF can jointly estimate precise semantics for continuous surfaces. The key to our approach is a range-aware unsigned distance function together with a surface-oriented semantic segmentation module. Extensive experiments show that RangeUDF clearly surpasses state-of-the-art approaches for surface reconstruction on four point cloud datasets. Moreover, RangeUDF demonstrates superior generalization capability across multiple unseen datasets, which is nearly impossible for all existing approaches.</p></div><div class="pub-extra bib" id="bib-wang2022rangeudf"><button class="copy-btn" type="button">Copy</button><pre>@article{wang2022rangeudf,
   title={Rangeudf: Semantic surface reconstruction from 3d point clouds},
   author={Wang, Bing and Yu, Zhengdi and Yang, Bo and Qin, Jie and Breckon, Toby and Shao, Ling and Trigoni, Niki and Markham, Andrew},
   journal={arXiv preprint arXiv:2204.09138},
   year={2022}
-}</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<!-- <li><em class="icon-chevron-right"></em> <a href="https://doi.org/10.1109/TVCG.2020.2988466">DOI</a></li> -->
-						</ul>
-					</div>
-				</div>		
-
-				<!-- 2022 publications -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span6 offset3">
-						<h2>2021</h2>
-					</div>
-				</div>
-				
-				<!-- 22' RangeUDF -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<a href="https://github.com/ZhengdiYu/P2-Net">
-							<img class="dropshadow pull-right" alt="" src="/publications/publications/p2net/p2net.png" width="190" height="108" />
-						</a>
-					</div>
-					<div class="span8">
-						<a href="https://github.com/ZhengdiYu/P2-Net">
-							<strong>P2-Net: Joint Description and Detection of Local Features for Pixel and Point Matching</strong>
-						</a>
-						<br />		
-						<a href="https://bingcs.github.io/">Bing Wang</a>,		
-						Changhao Chen, 
-						Zhaopeng Cui, 
-						<a href="https://sites.google.com/site/firmamentqj/">Jie Qin</a>,
-						Chris Xiaoxuan Lu, 
-						<b>Zhengdi Yu</b>, 
-						Peijun Zhao, 
-						Zhen Dong, 
-						Fan Zhu, 
-						<a href="https://www.cs.ox.ac.uk/people/niki.trigoni/">Niki Trigoni</a>, 
-						<a href="https://www.cs.ox.ac.uk/people/andrew.markham/">Andrew Markham</a>
-						<br />
-						<em><b>ICCV 2021</b></em>
-						<br />
-						<em>"this work takes the initiative to establish fine-grained correspondences between 2D images and 3D point clouds."</em>
-						<br />
-						<ul class="inline middot">
-							<li><em class="icon-home"></em> <a href="https://github.com/ZhengdiYu/P2-Net">project page</a></li>
-							<li><em class="icon-file"></em> <a href="https://arxiv.org/abs/2103.01055">paper</a></li>
-							<!-- <li><em class="icon-file"></em> <a href="https://semanticdh.github.io/ACR/static/pdfs/supplementary_material.pdf">supplemental material</a></li> -->
-							<li>
-								<em class="icon-circle-info"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(wang2021p2);">abstract</a>
-								<pre id="wang2021p2" class="invisible_text">Accurately describing and detecting 2D and 3D keypoints is crucial to establishing correspondences across images and point clouds. Despite a plethora of learning-based 2D or 3D local feature descriptors and detectors having been proposed, the derivation of a shared descriptor and joint keypoint detector that directly matches pixels and points remains under-explored by the community. This work takes the initiative to establish fine-grained correspondences between 2D images and 3D point clouds. In order to directly match pixels and points, a dual fully convolutional framework is presented that maps 2D and 3D inputs into a shared latent representation space to simultaneously describe and detect keypoints. Furthermore, an ultra-wide reception mechanism in combination with a novel loss function are designed to mitigate the intrinsic information variations between pixel and point local regions. Extensive experimental results demonstrate that our framework shows competitive performance in fine-grained matching between images and point clouds and achieves state-of-the-art results for the task of indoor visual localization.</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<li><em class="icon-github"></em> <a href="https://github.com/ZhengdiYu/P2-Net">source code</a></li>
-							<!-- <li><em class="icon-briefcase"></em> <a href="/publications/publications/acr#dataset">dataset</a></li> -->
-							<li>
-								<em class="icon-bookmark"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(wang2021p22);">bibtex</a>
-								<pre id="wang2021p22" class="invisible_text">
-@inproceedings{wang2021p2,
+}</pre></div>
+  </div>
+</article></div></div>
+<div class="year-group"><div class="year-label">2021</div><div class="pubs"><article class="pub reveal" data-tags="all" id="wang2021p2">
+  <a class="pub-media" href="https://arxiv.org/abs/2103.01055" target="_blank" rel="noopener" tabindex="-1"><img src="../assets/media/p2net.jpg" alt="P2-Net: Joint Description and Detection of Local Features for Pixel and Point Matching" loading="lazy" decoding="async"></a>
+  <div class="pub-body">
+    <div class="pub-meta"><span class="venue">ICCV 2021</span></div>
+    <h3><a href="https://arxiv.org/abs/2103.01055" target="_blank" rel="noopener">P2-Net: Joint Description and Detection of Local Features for Pixel and Point Matching</a></h3>
+    <p class="authors"><a href="https://bingcs.github.io/">Bing Wang</a>, Changhao Chen, Zhaopeng Cui, <a href="https://sites.google.com/site/firmamentqj/">Jie Qin</a>, Chris Xiaoxuan Lu, <b>Zhengdi Yu</b>, Peijun Zhao, Zhen Dong, Fan Zhu, <a href="https://www.cs.ox.ac.uk/people/niki.trigoni/">Niki Trigoni</a>, <a href="https://www.cs.ox.ac.uk/people/andrew.markham/">Andrew Markham</a></p>
+    <p class="tldr">Establishing fine-grained correspondences between 2D images and 3D point clouds.</p>
+    <div class="pub-links"><a class="pill" href="https://arxiv.org/abs/2103.01055" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Paper</a><a class="pill" href="https://github.com/ZhengdiYu/P2-Net" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Code</a><button class="pill" type="button" data-toggle="abs-wang2021p2" aria-expanded="false" aria-controls="abs-wang2021p2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>Abstract</button><button class="pill" type="button" data-toggle="bib-wang2021p2" aria-expanded="false" aria-controls="bib-wang2021p2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>BibTeX</button></div>
+    <div class="pub-extra" id="abs-wang2021p2"><p class="abstract">Accurately describing and detecting 2D and 3D keypoints is crucial to establishing correspondences across images and point clouds. Despite a plethora of learning-based 2D or 3D local feature descriptors and detectors having been proposed, the derivation of a shared descriptor and joint keypoint detector that directly matches pixels and points remains under-explored by the community. This work takes the initiative to establish fine-grained correspondences between 2D images and 3D point clouds. In order to directly match pixels and points, a dual fully convolutional framework is presented that maps 2D and 3D inputs into a shared latent representation space to simultaneously describe and detect keypoints. Furthermore, an ultra-wide reception mechanism in combination with a novel loss function are designed to mitigate the intrinsic information variations between pixel and point local regions. Extensive experimental results demonstrate that our framework shows competitive performance in fine-grained matching between images and point clouds and achieves state-of-the-art results for the task of indoor visual localization.</p></div><div class="pub-extra bib" id="bib-wang2021p2"><button class="copy-btn" type="button">Copy</button><pre>@inproceedings{wang2021p2,
   title={P2-net: Joint description and detection of local features for pixel and point matching},
   author={Wang, Bing and Chen, Changhao and Cui, Zhaopeng and Qin, Jie and Lu, Chris Xiaoxuan and Yu, Zhengdi and Zhao, Peijun and Dong, Zhen and Zhu, Fan and Trigoni, Niki and others},
   booktitle={Proceedings of the IEEE/CVF International Conference on Computer Vision},
   pages={16004--16013},
   year={2021}
-}</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<!-- <li><em class="icon-chevron-right"></em> <a href="https://doi.org/10.1109/TVCG.2020.2988466">DOI</a></li> -->
-						</ul>
-					</div>
-				</div>		
+}</pre></div>
+  </div>
+</article></div></div>
 
-				<!-- thesis -->
-				<br />
-				<div class="page-header" id="thesis">
-					<h1>Thesis</h1>
-				</div>
-
-				<!-- phd thesis -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<img class="pull-right" alt="" src="/images/durham.png" width="150" height="72" />
-					</div>
-					<!-- <div class="span2 offset1">
-						<img class="dropshadow pull-right" alt="" src="/images/durham.png" width="150" height="72" />
-					</div> -->
-					<div class="span8">
-						<strong> 3D Representation Learning for Shape Reconstruction and Understanding</strong>
-						<br />
-						<em>MRes Thesis, Durham University, 2023</em>
-						<br />
-						<!-- <br />
-						<em>"a more-or-less summary of the works published at TOMM'14, TMM'15 and MM'15"</em>
-						<br /> -->
-						<ul class="inline middot">
-							<li><em class="icon-file"></em> <a href="https://etheses.dur.ac.uk/15105/">paper</a></li>
-							<li>
-								<em class="icon-circle-info"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(yu20233d2);">abstract</a>
-								<pre id="yu20233d2" class="invisible_text">
-The real world we are living in is inherently composed of multiple 3D objects. However, most of the existing works in computer vision traditionally either focus on images or videos where the 3D information inevitably gets lost due to the camera projection. Traditional methods typically rely on hand-crafted algorithms and features with many constraints and geometric priors to understand the real world. However, following the trend of deep learning, there has been an exponential growth in the number of research works based on deep neural networks to learn 3D representations for complex shapes and scenes, which lead to many cutting-edged applications in augmented reality (AR), virtual reality (VR) and robotics as one of the most important directions for computer vision and computer graphics.
-<br />This thesis aims to build an intelligent system with dynamic 3D representations that can change over time to understand and recover the real world with semantic, instance and geometric information and eventually bridge the gap between the real world and the digital world. As the first step towards the challenges, this thesis explores both explicit representations and implicit representations by explicitly addressing the existing open problems in these areas. This thesis starts from neural implicit representation learning on 3D scene representation learning and understanding and moves to a parametric model based explicit 3D reconstruction method. Extensive experimentation over various benchmarks on various domains demonstrates the superiority of our method against previous state-of-the-art approaches, enabling many applications in the real world. Based on the proposed methods and current observations of open problems, this thesis finally presents a comprehensive conclusion with potential future research directions.</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<li>
-								<em class="icon-bookmark"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(yu20233d);">bibtex</a>
-								<pre id="yu20233d" class="invisible_text">
-@phdthesis{yu20233d,
+  <div class="year-group"><div class="year-label">Thesis</div><div class="pubs"><article class="pub reveal" data-tags="all" id="yu20233d">
+  <a class="pub-media" style="background:#fff;padding:28px" href="https://etheses.dur.ac.uk/15105/" target="_blank" rel="noopener" tabindex="-1"><img style="object-fit:contain" src="../images/durham.png" alt="3D Representation Learning for Shape Reconstruction and Understanding" loading="lazy" decoding="async"></a>
+  <div class="pub-body">
+    <div class="pub-meta"><span class="venue">MRes Thesis · Durham University · 2023</span></div>
+    <h3><a href="https://etheses.dur.ac.uk/15105/" target="_blank" rel="noopener">3D Representation Learning for Shape Reconstruction and Understanding</a></h3>
+    <p class="authors"><b>Zhengdi Yu</b></p>
+    <p class="tldr">Explicit and implicit 3D representations for scene understanding and parametric hand reconstruction.</p>
+    <div class="pub-links"><a class="pill" href="https://etheses.dur.ac.uk/15105/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Thesis</a><button class="pill" type="button" data-toggle="abs-yu20233d" aria-expanded="false" aria-controls="abs-yu20233d"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 10h16M4 14h10M4 18h7"/></svg>Abstract</button><button class="pill" type="button" data-toggle="bib-yu20233d" aria-expanded="false" aria-controls="bib-yu20233d"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"/></svg>BibTeX</button></div>
+    <div class="pub-extra" id="abs-yu20233d"><p class="abstract">The real world we are living in is inherently composed of multiple 3D objects. However, most of the existing works in computer vision traditionally either focus on images or videos where the 3D information inevitably gets lost due to the camera projection. Traditional methods typically rely on hand-crafted algorithms and features with many constraints and geometric priors to understand the real world. However, following the trend of deep learning, there has been an exponential growth in the number of research works based on deep neural networks to learn 3D representations for complex shapes and scenes, which lead to many cutting-edged applications in augmented reality (AR), virtual reality (VR) and robotics as one of the most important directions for computer vision and computer graphics.
+This thesis aims to build an intelligent system with dynamic 3D representations that can change over time to understand and recover the real world with semantic, instance and geometric information and eventually bridge the gap between the real world and the digital world. As the first step towards the challenges, this thesis explores both explicit representations and implicit representations by explicitly addressing the existing open problems in these areas. This thesis starts from neural implicit representation learning on 3D scene representation learning and understanding and moves to a parametric model based explicit 3D reconstruction method. Extensive experimentation over various benchmarks on various domains demonstrates the superiority of our method against previous state-of-the-art approaches, enabling many applications in the real world. Based on the proposed methods and current observations of open problems, this thesis finally presents a comprehensive conclusion with potential future research directions.</p></div><div class="pub-extra bib" id="bib-yu20233d"><button class="copy-btn" type="button">Copy</button><pre>@phdthesis{yu20233d,
   title={3D Representation Learning for Shape Reconstruction and Understanding},
   author={YU, ZHENGDI},
   year={2023},
   school={Durham University}
-}</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<li><em class="icon-chevron-right"></em> <a href="https://doi.org/10.5353/th_b5543983">DOI</a></li>
-						</ul>
-					</div>
-				</div>
-				<p>&nbsp;</p>
+}</pre></div>
+  </div>
+</article></div></div>
+</div>
+</main>
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>&copy; 2026 Zhengdi Yu &middot; Last updated December 2026</div>
+    <div class="socials-sm"><a href="https://scholar.google.com/citations?user=yo6O6MMAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.24 13.77 0 9.5 12 0l12 9.5-5.24 4.27A7.47 7.47 0 0 0 12 9.5a7.47 7.47 0 0 0-6.76 4.27ZM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14Z"/></svg></a><a href="https://github.com/ZhengdiYu" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.67 5.56.67 11.83c0 5 3.24 9.25 7.75 10.75.57.1.78-.25.78-.55v-1.93c-3.15.69-3.82-1.52-3.82-1.52-.52-1.31-1.26-1.66-1.26-1.66-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.74 2.66 1.24 3.31.95.1-.74.4-1.24.72-1.52-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.44.11-3 0 0 .95-.31 3.12 1.16a10.8 10.8 0 0 1 5.68 0c2.17-1.47 3.12-1.16 3.12-1.16.62 1.56.23 2.71.11 3 .73.79 1.17 1.8 1.17 3.04 0 4.35-2.66 5.31-5.19 5.59.41.35.77 1.04.77 2.1v3.11c0 .3.21.66.79.55a11.34 11.34 0 0 0 7.74-10.75C23.33 5.56 18.27.5 12 .5Z"/></svg></a><a href="https://www.linkedin.com/in/zhengdi-yu/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a><a href="https://x.com/Zhengdi_Yu" target="_blank" rel="noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></svg></a><a href="https://www.researchgate.net/profile/Zhengdi-Yu" target="_blank" rel="noopener" aria-label="ResearchGate" title="ResearchGate"><svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="14" letter-spacing="-0.5" fill="currentColor">RG</text></svg></a></div>
+  </div>
+</footer>
 
-
-	<footer id="content-info" class="container" role="contentinfo">
-		<table width="100%">
-			<tr>
-				<td>
-					<p class="copy"><small>&copy; 2025 Zhengdi Yu</small></p>
-				</td>
-				<td style="text-align:right">
-					<p class="copy"><small>Last updated: 8/2025</small></p>
-				</td>
-				<!-- <td style="text-align:right">
-					<a href="https://SiteStates.com" title="Site access statistics">
-						<img src="https://SiteStates.com/show/image/31185.jpg" border="0" />
-					</a>
-				</td> -->
-			</tr>
-		</table>
-	</footer>
-
-	<!-- From http://stackoverflow.com/a/11668413/72470 -->
-	<script>
-	  !function ($) {
-		$(function(){
-		  window.prettyPrint && prettyPrint()
-		})
-	  }(window.jQuery)
-	</script>
-
+<script src="../assets/js/site.js"></script>
 </body>
 </html>

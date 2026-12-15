@@ -1,335 +1,93 @@
 <!doctype html>
-<!--[if lt IE 7]> <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
-<!--[if IE 7]>    <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
-<!--[if IE 8]>    <html class="no-js lt-ie9" lang="en"> <![endif]-->
-<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+<html lang="en" class="no-js">
 <head>
-	<meta charset="utf-8">
-	<meta name="google-site-verification" content="L2t4WUlr-d1jKWcdTLvESXmytW2TiXxjTxztz1dfgkk" />
-	<title>Research | Zhengdi Yu</title>
-
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<script src="/js/vendor/modernizr-2.5.3.min.js"></script>
-
-	<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
-	<script>window.jQuery || document.write('<script src="/js/vendor/jquery-1.7.2.min.js"><\/script>')</script>
-
-	<script src="/js/vendor/spamspan.min.js"></script>
-	<script src="/js/vendor/prettify.js"></script>
-
-	<link rel="stylesheet" href="/plugins/social-media-widget/social_widget.css?ver=3.9.1">
-	<link rel="stylesheet" href="/glyphicons/css/glyphicons.css">
-	<link rel="stylesheet" href="/css/bootstrap.css">
-	<link rel="stylesheet" href="/css/bootstrap-responsive.css">
-	<link rel="stylesheet" href="/css/app.css">
-	<script type='text/javascript' src='/js/plugins.js'></script>
-	<script type='text/javascript' src='/js/main.js'></script>
-	<link rel="canonical" href="/">
-	<link rel="shortcut icon" href="/images/logo.png">
-
-	<style type="text/css">
-		a.toggle_text_link {
-			cursor:pointer;
-		}
-
-		pre.invisible_text {
-			display: none;
-		}
-
-		/* Imperial Blue Banner Override - High specificity to override Bootstrap */
-		body .navbar-inner,
-		body .navbar .btn-navbar {
-			background-color: #002147 !important; /* Solid Imperial blue */
-			background-image: none !important; /* Remove all gradients */
-			background-repeat: repeat-x !important;
-		}
-
-		/* White text for navbar */
-		body .navbar .brand,
-		body .navbar .nav > li > a {
-			color: #ffffff !important; /* White text for contrast */
-			font-weight: bold;
-		}
-
-		/* Ensure proper brand positioning */
-		body .navbar .brand {
-			float: left !important;
-			margin-left: 0 !important;
-			padding: 10px 15px !important;
-			line-height: 20px !important;
-			text-decoration: none !important;
-		}
-
-		/* Active and hover states */
-		body .navbar .nav .current-page-ancestor > a,
-		body .navbar .nav .current-page-ancestor > a:hover,
-		body .navbar .nav .active > a,
-		body .navbar .nav .active > a:hover {
-			background-color: rgba(255, 255, 255, 0.2) !important; /* Light overlay for active state */
-			color: #ffffff !important; /* White text for contrast */
-			font-weight: bold;
-		}
-
-		body .nav-collapse .nav > li > a:hover,
-		body .nav-collapse .dropdown-menu a:hover {
-			background-color: rgba(255, 255, 255, 0.15) !important; /* Light overlay for hover state */
-			color: #ffffff !important; /* White text for contrast */
-			font-weight: bold;
-		}
-	</style>
-	<script language="javascript" type="text/javascript">
-		function toggle(element) {
-			if(element.style.display=="block") {
-				element.style.display="none";
-			} else {
-				element.style.display="block";
-			}
-		}
-	</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Zhengdi Yu</title>
+<meta name="description" content="Engineering projects by Zhengdi Yu: real-time motion capture and 3D interaction simulation with Blender, Unity and Unreal Engine.">
+<meta name="author" content="Zhengdi Yu">
+<meta name="google-site-verification" content="L2t4WUlr-d1jKWcdTLvESXmytW2TiXxjTxztz1dfgkk">
+<link rel="canonical" href="https://zhengdiyu.github.io/projects/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Projects | Zhengdi Yu">
+<meta property="og:description" content="Engineering projects by Zhengdi Yu: real-time motion capture and 3D interaction simulation with Blender, Unity and Unreal Engine.">
+<meta property="og:url" content="https://zhengdiyu.github.io/projects/">
+<meta property="og:image" content="https://zhengdiyu.github.io/assets/media/portrait.jpg">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@Zhengdi_Yu">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e0e12" media="(prefers-color-scheme: dark)">
+<link id="favicon" rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&family=Jersey+10&family=Silkscreen&display=swap">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link id="voxel-css" rel="stylesheet" href="../assets/css/voxel.css">
+<script>(function(){var r=document.documentElement;var s=null;try{s=new URLSearchParams(location.search).get("style")||localStorage.getItem("style")}catch(e){}if(!/^(classic|voxel)(-thin)?$/.test(s||""))s="voxel-thin";r.setAttribute("data-style",s);document.getElementById("voxel-css").disabled=s.indexOf("voxel")!==0;if(s.indexOf("voxel")===0){var f=document.getElementById("favicon");f.href=f.href.replace("favicon.svg","favicon-voxel.svg")}try{localStorage.setItem("style",s)}catch(e){}})();</script>
+<script>(function(){try{var t=localStorage.getItem("theme");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 </head>
-
-<body class="page page-id-25 page-parent page-template-default top-navbar">
-  <!--[if lt IE 7]><div class="alert">Your browser is <em>ancient!</em> <a href="http://browsehappy.com/">Upgrade to a different browser</a> or <a href="http://www.google.com/chromeframe/?redirect=true">install Google Chrome Frame</a> to experience this site.</div><![endif]-->
-
-    <header id="banner" class="navbar navbar-fixed-top" role="banner">
-		<div class="navbar-inner">
-			<div class="container">
-				<a class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-				</a>
-				<a class="brand" href="/">
-					Zhengdi Yu
-				</a>
-				<nav id="nav-main" class="nav-collapse" role="navigation">
-					<ul class="nav">
-						<li class="menu-home"><a href="/">Home</a></li>
-						<li class="menu-publications"><a href="/publications/">Publications</a></li>
-						<li class="menu-projects active active"><a href="/projects/">Projects</a></li>
-					</ul>
-				</nav>
-			</div>
-		</div>
-	</header>
-
-    <div id="wrap" class="container" role="document">
-		<div id="content" class="row">
-			<!--======= Projects ========-->
-			<div id="main" class="span12" role="main">
-				<div class="page-header" id="Projects">
-					<h1>Projects</h1>
-				</div>
-
-				<!-- google scholar & dblp -->
-				<!-- <div align="center">
-					<img src="/images/scholar.png" width="15" height="15" /> <a href="https://scholar.google.com/citations?user=yo6O6MMAAAAJ&hl=en&oi=ao">Google Scholar</a>
-					&nbsp;&nbsp;&middot;&nbsp;&nbsp;
-					<img src="/images/dblp.png" width="15" height="15" /> <a href="https://dblp.org/pid/286/8249.html">DBLP</a>
-					&nbsp;&nbsp;&middot;&nbsp;&nbsp;
-					<img src="/images/ResearchGate.png" width="15" height="15" /> <a href="https://www.researchgate.net/profile/Zhengdi-Yu">ResearchGate</a>
-				</div> -->
-
-
-				<!--======= Projects ========-->
-				<!-- <div class="page-header" id="projects">
-					<h1>Side Projects</h1>
-				</div> -->
-
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<a href="/projects/mocap/">
-							<img class="dropshadow pull-right" alt="" src="/projects/mocap/ailing.gif" width="190" height="108" />
-						</a>
-					</div>
-					<div class="span8">
-						<a href="/projects/mocap/">
-							<strong>Tencent AI Lab Full-body Motion Capture System</strong>
-						</a>
-						<br />
-						<em>Key program in 2023</em>
-						<br />
-						Work at <em><a href="https://www.tencent.com/en-us/index.html">Tencent AI Lab</a></em>
-						<br />
-						<em>"A real-time full-body MoCap based on holistic 3D pose estimation system."</em>
-						<br />
-						<ul class="inline middot">
-							<!-- <li><em class="icon-home"></em> <a href="/research/projects/speaker-following-subtitles/">project page</a></li> -->
-							<li>
-								<em class="icon-circle-info"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(subtitle_project);">project summary</a>
-								<pre id="subtitle_project" class="invisible_text">
-A full-body MoCap based on holistic 3D pose estimation system developed by me and will be commercially used for Tencent as a key program, including face, hand, body pose estimation. This project is based on my research paper of 3D Pose estimation done in Tencent AI Lab.
-
-This projects is developed independently by <strong>Blender</strong> and <strong>Unreal Engine 4</strong>.</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<li><em class="icon-facetime-video"></em>
-								<a href="https://youtu.be/ByQWcLgiSdY">video demo #1</a>
-							</li>
-							<li><em class="icon-facetime-video"></em>
-								<a href="https://youtu.be/2VxXxU9Jodw">video demo #2</a>
-							</li>
-						</ul>
-					</div>
-				</div>
-				<p>&nbsp;</p>
-
-				<!-- 3D Infrared Building Modeling -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<img class="dropshadow pull-right" alt="" src="/projects/hoi/hand.gif" width="190" height="108" />
-					</div>
-					<div class="span8" style="vertical-align: center;">
-						<strong>Virtual world for interaction</strong>
-						<br />
-						<em>2023</em>
-						<br />
-						Work at <em><a href="https://www.tencent.com/en-us/index.html">Tencent AI Lab</a></em>
-						<br />
-						<em>"3D simulation for visualizing interactions"</em>
-						<br />
-						<ul class="inline middot">
-							<li> <!-- !!!important: should not put toggle texts in first <li>, which will cause weird line breaks of following <li>s -->
-								<em class="icon-circle-info"></em>
-								<a class="toggle_text_link" onclick="javascript:toggle(infrared_building_modeling_project);">project summary</a>
-								<pre id="infrared_building_modeling_project" class="invisible_text">
-Based on my research paper of interacting hand reconstruction done in Tencent AI Lab.</pre> <!-- put </pre> on this line to avoid new unwanted line breaks after bibtex -->
-							</li>
-							<li><em class="icon-facetime-video"></em>
-								<a href="https://www.youtube.com/watch?v=VL287C0xbNY">video demo #1</a>
-							</li>
-						</ul>
-					</div>
-				</div>
-				<p>&nbsp;</p>
-
-				<!-- Additional Videos Section -->
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span6">
-						<!-- Left Video -->
-						<div style="text-align: center; margin-bottom: 20px;">
-							<!-- <h4>Project Video 3</h4> -->
-							<video width="100%" controls autoplay muted loop style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-								<source src="/projects/videos/1.mp4" type="video/mp4">
-								Your browser does not support the video tag.
-							</video>
-						</div>
-					</div>
-					<div class="span6">
-						<!-- Right Video -->
-						<div style="text-align: center; margin-bottom: 20px;">
-							<!-- <h4>Project Video 4</h4> -->
-							<video width="100%" controls autoplay muted loop style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
-								<source src="/projects/videos/2.mp4" type="video/mp4">
-								Your browser does not support the video tag.
-							</video>
-						</div>
-					</div>
-				</div>
-				
-				<!-- Technology Icons Section -->
-				<div class="row" style="margin-bottom: 1em; text-align: center;">
-					<div class="span12">
-						<h4 style="margin-bottom: 20px;">Platforms</h4>
-						<div style="display: flex; justify-content: center; gap: 40px; align-items: center;">
-							<a href="https://www.blender.org/" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-								<img src="/images/blender.png" alt="Blender" style="height: 60px; width: auto; opacity: 0.8; transition: opacity 0.3s ease;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'" />
-							</a>
-							<a href="https://unity.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-								<img src="/images/unity.png" alt="Unity" style="height: 60px; width: auto; opacity: 0.8; transition: opacity 0.3s ease;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'" />
-							</a>
-							<a href="https://www.unrealengine.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: none;">
-								<img src="/images/ue.png" alt="Unreal Engine" style="height: 60px; width: auto; opacity: 0.8; transition: opacity 0.3s ease;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0.8'" />
-							</a>
-						</div>
-					</div>
-				</div>
-				<p>&nbsp;</p>
-
-				<!--======= Patents ========-->
-				<!-- <div class="page-header" id="patents">
-					<h1>Issued Patents</h1>
-				</div>					
-
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span6 offset3">
-						<h2>US Patents</h2>
-					</div>
-				</div>
-
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<img class="dropshadow pull-right" alt="" src="/images/patent_us.png" width="190" height="108" />
-					</div>
-
-					<div class="span9">
-						<ol>
-							<li><strong><a href="https://patents.google.com/patent/US11248911B2">11248911</a>: Method and Device for Aligning Coordinate of Position Device with Coordinate of IMU</strong>, <em>granted on Feb. 15, 2022</em></li>
-							<li><strong><a href="https://patents.google.com/patent/US11127156B2">11127156</a>: Method of Device Tracking, Terminal Device, and Storage Medium</strong>, <em>granted on Sep. 21, 2021</em></li>
-							<li><strong><a href="https://patents.google.com/patent/US11113849B2">11113849</a>: Method of Controlling Virtual Content, Terminal Device and Computer Readable Medium</strong>, <em>granted on Sep. 7, 2021</em></li>
-							<li><strong><a href="https://patents.google.com/patent/US10977869B2">10977869</a>: Interactive Method and Augmented Reality System</strong>, <em>granted on Apr. 13, 2021</em></li>
-							<li><strong><a href="https://patents.google.com/patent/US10922846B2">10922846</a>: Method, Device and System for Identifying Light Spot</strong>, <em>granted on Feb. 16, 2021</em></li>
-							<li><strong><a href="https://patents.google.com/patent/US10916020B2">10916020</a>: Method and Device for Identifying Light Source</strong>, <em>granted on Feb. 9, 2021</em></li>
-							<li><strong><a href="https://patents.google.com/patent/US10915750B2">10915750</a>: Method and Device for Searching Stripe Set</strong>, <em>granted on Feb. 9, 2021</em></li>
-							<li><strong><a href="https://patents.google.com/patent/US10895799B2">10895799</a>: Method and Device for Identifying Flashing Light Source</strong>, <em>granted on Jan. 19, 2021</em></li>
-							<li><strong><a href="https://patents.google.com/patent/US10795456B2">10795456</a>: Method, Device and Terminal for Determining Effectiveness of Stripe Set</strong>, <em>granted on Oct. 6, 2020</em></li>
-							<li><strong><a href="https://patents.google.com/patent/US10402988B2">10402988</a>: Image Processing Apparatuses and Methods</strong>, <em>granted on Sep. 3, 2019</em></li>
-							<li><strong><a href="https://patents.google.com/patent/US10347002B2">10347002</a>: Electronic Tracking Device, Electronic Tracking System and Electronic Tracking Method</strong>, <em>granted on Jul. 9, 2019</em></li>
-							<li><strong><a href="https://patents.google.com/patent/US10319100B2">10319100</a>: Methods, Devices, and Systems for Identifying and Tracking an Object with Multiple Cameras</strong>, <em>granted on Jun. 11, 2019</em></li>
-						</ol>
-					</div>
-				</div>					 -->
-				
-				
-				<!-- CN Patents -->
-				<!-- <div class="row" style="margin-bottom: 1em;">
-					<div class="span6 offset3">
-						<h2>CN Patents</h2>
-					</div>
-				</div>
-
-				<div class="row" style="margin-bottom: 1em;">
-					<div class="span2 offset1">
-						<img class="dropshadow pull-right" alt="" src="/images/patent_cn.png" width="190" height="108" />
-					</div>
-
-					<div class="span9">
-						<ol start="13">	
-							<li><strong><a href="https://patents.google.com/patent/CN114240981B/en">2023010093</a>: Marking Recognition Method and Device</strong>, <em>granted on Jun. 6, 2025</em></li>										
-						</ol>
-					</div>
-				</div>													 -->
-
-			</div><!-- /#main -->
-		</div><!-- /#content -->
+<body>
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="../index.html">Zhengdi Yu</a>
+    <nav aria-label="Main"><ul class="nav-links"><li><a href="../index.html#about">About</a></li><li><a href="../index.html#news">News</a></li><li><a href="../publications/index.html">Publications</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../projects/index.html" class="active">Projects</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+    <div class="nav-actions">
+      <button class="icon-btn style-toggle" type="button" aria-label="Switch to classic style" title="Switch to classic style"><span class="to-classic">Classic</span><span class="to-voxel">Voxel</span></button>
+      <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <button class="icon-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
+  </div>
+</header>
+<main>
+<section class="page-hero">
+  <div class="container">
+    <span class="kicker">Engineering</span>
+    <h1>Projects</h1>
+    <p>Taking research into real-time systems: motion capture, simulation and rendering pipelines.</p>
+  </div>
+</section>
+<section class="section" style="padding-top:24px">
+  <div class="container"><article class="proj reveal">
+  <div class="proj-media"><video data-autoplay data-src="../assets/media/mocap.mp4" poster="../assets/media/mocap.jpg" muted loop playsinline preload="none" aria-label="Full-body Motion Capture System"></video></div>
+  <div>
+    <span class="kicker">Key program</span>
+    <h3>Full-body Motion Capture System</h3>
+    <div class="meta">Tencent AI Lab &middot; 2023</div>
+    <p style="margin-top:14px">A real-time, full-body motion-capture system built on holistic 3D pose estimation of face, hands and body, based on my 3D pose estimation research at Tencent AI Lab and developed for commercial use at Tencent. Built independently with Blender and Unreal Engine 4.</p>
+    <div class="pub-links"><a class="pill" href="https://youtu.be/ByQWcLgiSdY" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z" fill="currentColor"/></svg>Demo 1</a><a class="pill" href="https://youtu.be/2VxXxU9Jodw" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z" fill="currentColor"/></svg>Demo 2</a></div>
+  </div>
+</article><article class="proj reveal">
+  <div class="proj-media"><video data-autoplay data-src="../assets/media/hoi.mp4" poster="../assets/media/hoi.jpg" muted loop playsinline preload="none" aria-label="Virtual World for Interaction"></video></div>
+  <div>
+    <span class="kicker">3D simulation</span>
+    <h3>Virtual World for Interaction</h3>
+    <div class="meta">Tencent AI Lab &middot; 2023</div>
+    <p style="margin-top:14px">3D simulation for visualising hand interactions, based on my research on interacting two-hand reconstruction (ACR) at Tencent AI Lab.</p>
+    <div class="pub-links"><a class="pill" href="https://www.youtube.com/watch?v=VL287C0xbNY" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z" fill="currentColor"/></svg>Demo</a></div>
+  </div>
+</article></div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><div><span class="kicker">Showreel</span><h2>Renders &amp; demos</h2></div></div>
+    <div class="feature-img reveal"><img src="../assets/media/scene.jpg" alt="Rendered classroom scene populated with animated 3D human bodies" loading="lazy"></div>
+    <div class="reel reveal"><video data-autoplay data-src="../projects/videos/1.mp4" muted loop playsinline controls preload="none"></video><video data-autoplay data-src="../projects/videos/2.mp4" muted loop playsinline controls preload="none"></video></div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><div><span class="kicker">Toolbox</span><h2>Platforms</h2></div></div>
+    <div class="platforms reveal"><a href="https://www.blender.org/" target="_blank" rel="noopener" title="Blender"><img src="../images/blender.png" alt="Blender"></a><a href="https://unity.com/" target="_blank" rel="noopener" title="Unity"><img src="../images/unity.png" alt="Unity"></a><a href="https://www.unrealengine.com/" target="_blank" rel="noopener" title="Unreal Engine"><img src="../images/ue.png" alt="Unreal Engine"></a></div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>&copy; 2026 Zhengdi Yu &middot; Last updated December 2026</div>
+    <div class="socials-sm"><a href="https://scholar.google.com/citations?user=yo6O6MMAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.24 13.77 0 9.5 12 0l12 9.5-5.24 4.27A7.47 7.47 0 0 0 12 9.5a7.47 7.47 0 0 0-6.76 4.27ZM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14Z"/></svg></a><a href="https://github.com/ZhengdiYu" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.73.5.67 5.56.67 11.83c0 5 3.24 9.25 7.75 10.75.57.1.78-.25.78-.55v-1.93c-3.15.69-3.82-1.52-3.82-1.52-.52-1.31-1.26-1.66-1.26-1.66-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.74 2.66 1.24 3.31.95.1-.74.4-1.24.72-1.52-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.44.11-3 0 0 .95-.31 3.12 1.16a10.8 10.8 0 0 1 5.68 0c2.17-1.47 3.12-1.16 3.12-1.16.62 1.56.23 2.71.11 3 .73.79 1.17 1.8 1.17 3.04 0 4.35-2.66 5.31-5.19 5.59.41.35.77 1.04.77 2.1v3.11c0 .3.21.66.79.55a11.34 11.34 0 0 0 7.74-10.75C23.33 5.56 18.27.5 12 .5Z"/></svg></a><a href="https://www.linkedin.com/in/zhengdi-yu/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a><a href="https://x.com/Zhengdi_Yu" target="_blank" rel="noopener" aria-label="X" title="X"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.65l-5.21-6.82-5.97 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23Zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64Z"/></svg></a><a href="https://www.researchgate.net/profile/Zhengdi-Yu" target="_blank" rel="noopener" aria-label="ResearchGate" title="ResearchGate"><svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="17" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="14" letter-spacing="-0.5" fill="currentColor">RG</text></svg></a></div>
+  </div>
+</footer>
 
-	<footer id="content-info" class="container" role="contentinfo">
-		<table width="100%">
-			<tr>
-				<td>
-					<p class="copy"><small>&copy; 2025 Zhengdi Yu</small></p>
-				</td>
-				<td style="text-align:right">
-					<p class="copy"><small>Last updated: 8/2025</small></p>
-				</td>
-				<!-- <td style="text-align:right">
-					<a href="https://SiteStates.com" title="Site access statistics">
-						<img src="https://SiteStates.com/show/image/31185.jpg" border="0" />
-					</a>
-				</td> -->
-			</tr>
-		</table>
-	</footer>
-
-	<!-- From http://stackoverflow.com/a/11668413/72470 -->
-	<script>
-	  !function ($) {
-		$(function(){
-		  window.prettyPrint && prettyPrint()
-		})
-	  }(window.jQuery)
-	</script>
-
+<script src="../assets/js/site.js"></script>
 </body>
 </html>
