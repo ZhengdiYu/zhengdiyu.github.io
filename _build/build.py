@@ -274,13 +274,13 @@ def page_home():
         imgs = "".join(f'<img src="{l if l.startswith("http") else pre + l}" alt="" loading="lazy">' for l in logos)
         return (f'<li><a class="exp" href="{e["url"]}" target="_blank" rel="noopener">'
                 f'<span class="exp-logo{" multi" if len(logos) > 1 else ""}">{imgs}</span>'
-                f'<span class="exp-body"><span class="exp-top"><span class="exp-role">{esc(e["role"])}</span>'
+                f'<span class="exp-body"><span class="exp-top"><span class="exp-role">{"<br>".join(esc(r) for r in (e["role"] if isinstance(e["role"], list) else [e["role"]]))}</span>'
                 f'<span class="exp-when">{esc(e["when"])}</span></span>'
                 f'<span class="exp-org">{esc(e["org"])}</span></span></a></li>')
     exps = "".join(
         f'<div class="exp-group"><h3 class="exp-kind">{label}</h3><ul class="exp-list">'
         + "".join(exp_item(e) for e in EXPERIENCE if e["kind"] == kind) + '</ul></div>'
-        for kind, label in (("industry", "Industry"), ("academia", "Education")))
+        for kind, label in (("industry", "Industry"), ("academia", "Academia")))
     emails = "".join(
         f'<li><a data-u="{u}" data-d="{d}" href="#">{esc(u)} [at] {esc(d)}</a>{f"<small>{n}</small>" if n else ""}</li>'
         for u, d, n in SITE["emails"])
