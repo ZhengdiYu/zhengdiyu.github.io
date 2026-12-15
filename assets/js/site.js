@@ -164,15 +164,25 @@
     vids.forEach(function (v) { if (v.dataset.src) v.src = v.dataset.src; v.play(); });
   }
 
-  /* ---- visitor globe: show a note if the widget didn't render (e.g. opened from disk, blocked) ---- */
+  /* ---- visitor globe (ClustrMaps) ----
+     Local file:// previews can't load the widget, so they get a short note.
+     On the live site, give the widget time; if it never renders (e.g. blocked
+     by a content blocker), hide the card instead of leaving an empty box. */
   var globe = document.querySelector(".globe");
   if (globe) {
-    setTimeout(function () {
-      var rendered = Array.prototype.some.call(globe.children, function (el) {
-        return !/^(SCRIPT|P)$/.test(el.tagName) && el.offsetHeight > 0;
+    var local = location.protocol === "file:";
+    var globeRendered = function () {
+      var inside = Array.prototype.some.call(globe.querySelectorAll("*"), function (el) {
+        return !/^(SCRIPT|P)$/.test(el.tagName);
       });
-      if (!rendered) globe.classList.add("empty");
-    }, 4000);
+      return inside || !!document.querySelector('iframe[src*="clustrmaps"], img[src*="clustrmaps"], a[href*="clustrmaps"], canvas');
+    };
+    setTimeout(function () {
+      if (globeRendered()) return;
+      if (local) { globe.classList.add("empty"); return; }
+      var card = globe.closest(".globe-card");
+      if (card) card.classList.add("globe-off");
+    }, local ? 3000 : 12000);
   }
 
   /* ---- reveal on scroll ---- */

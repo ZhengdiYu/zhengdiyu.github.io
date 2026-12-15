@@ -394,6 +394,8 @@ address { font-style: normal; color: var(--text-2); line-height: 1.7; }
 .globe-card .globe canvas, .globe-card .globe iframe, .globe-card .globe img { margin: 0 auto; }
 .globe-fallback { display: none; margin: 36px 0 0; font-size: 14px; color: var(--muted); }
 .globe.empty .globe-fallback { display: block; }
+.globe-card.globe-off { display: none; }
+.contact-grid:has(.globe-off) { grid-template-columns: 1.2fr 1fr; }
 @media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr 1fr; } .globe-card { grid-column: span 2; } }
 @media (max-width: 600px) { .contact-grid { grid-template-columns: 1fr; } .globe-card { grid-column: auto; } }
 
