@@ -36,7 +36,7 @@ BIO = [
     'I am a PhD student in the <a href="https://circle-group.github.io/">CIRCLE Group</a> at '
     '<a href="https://www.imperial.ac.uk/">Imperial College London</a>, supervised by '
     '<a href="https://tolgabirdal.github.io/">Prof. Tolga Birdal</a> and working with '
-    '<a href="https://www.imperial.ac.uk/people/s.zafeiriou">Prof. Stefanos Zafeiriou</a>, and a research intern at '
+    '<a href="https://scholar.google.com/citations?user=QKOH5iYAAAAJ&hl=en">Prof. Stefanos Zafeiriou</a>, and a research intern at '
     '<a href="https://www.epicgames.com/">Epic Games</a>. I study how hands and human bodies move and interact with '
     'objects, building geometric models that recover and generate 4D human motion, hand–object and human–object '
     'interactions from real-world video.',
