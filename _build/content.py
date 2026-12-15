@@ -70,7 +70,7 @@ EXPERIENCE = [
     dict(kind="industry", org="Tencent AI Lab", url="https://ailab.tencent.com/ailab/en/index/", logo="assets/media/logos/tencent.png",
          role="Research Intern", when="2022–2023"),
     dict(kind="academia", org="Durham University", url="https://www.dur.ac.uk/", logo="assets/media/logos/durham.png",
-         role="MRes in Computer Science", when="2023"),
+         role="MRes in Computer Science", when="2021–2023"),
 ]
 
 # kind: paper | award | career | edu.  `text` may contain HTML.
