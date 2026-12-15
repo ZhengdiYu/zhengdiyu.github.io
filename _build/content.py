@@ -59,7 +59,9 @@ AFFILIATIONS = [
 # Experience section (home page), shown in this order.
 EXPERIENCE = [
     dict(kind="academia", org="Imperial College London", url="https://www.imperial.ac.uk/", logo="assets/media/logos/imperial.png",
-         role=["PhD Student", "Research Assistant"], when="2023–present"),
+         role="PhD in Computing", when="2023–present"),
+    dict(kind="academia", org="Imperial College London", url="https://www.imperial.ac.uk/", logo="assets/media/logos/imperial.png",
+         role="Research Assistant", when="2023–present"),
     dict(kind="industry", org="Epic Games", url="https://www.epicgames.com/",
          logo="https://upload.wikimedia.org/wikipedia/commons/3/31/Epic_Games_logo.svg",
          role="Research Intern", when="2026–present"),
